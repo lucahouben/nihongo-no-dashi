@@ -1,0 +1,814 @@
+﻿kanji,jlpt_level,wanikani_level,meaning,onyomi,kunyomi,example_word,example_word_reading,example_sentence,translation
+一,N5,1,"one, one radical (no.1)",イチ、イツ,ひと-、ひと.つ,一つ,ひと.つ,りんごが一つあります。,There is one apple.
+七,N5,1,seven,シチ,なな、なな.つ、なの,七つ,なな.つ,ほしが七つならぶ。,Seven stars line up.
+三,N5,1,three,サン、ゾウ,み、み.つ、みっ.つ,三つ,みっ.つ,りんごが三つある。,There are three apples.
+上,N5,1,"above, up",ジョウ、ショウ、シャン,うえ、-うえ、うわ-、かみ、あ.げる、-あ.げる、あ.がる、-あ.がる、あ.がり、-あ.がり、のぼ.る、のぼ.り、のぼ.せる、のぼ.す、たてまつ.る,上,うえ,つくえの上に本がある。,There is a book on the desk.
+下,N5,1,"below, down, descend, give, low, inferior",カ、ゲ,した、しも、もと、さ.げる、さ.がる、くだ.る、くだ.り、くだ.す、-くだ.す、くだ.さる、お.ろす、お.りる,下,した,つくえの下にねこがいる。,There is a cat under the desk.
+九,N5,1,nine,キュウ、ク,ここの、ここの.つ,九つ,ここの.つ,みかんが九つある。,There are nine mandarin oranges.
+二,N5,1,"two, two radical",ニ、ジ,ふた、ふた.つ、ふたたび,二つ,ふた.つ,たまごが二つある。,There are two eggs.
+人,N5,1,person,ジン、ニン,ひと、-り、-と,人,ひと,人がおおぜいいる。,There are many people.
+入,N5,1,"enter, insert",ニュウ、ジュ,い.る、-い.る、-い.り、い.れる、-い.れ、はい.る,入れる,い.れる,はこに入れる。,I put it into the box.
+八,N5,1,"eight, eight radical",ハチ,や、や.つ、やっ.つ、よう,八つ,やっ.つ,クッキーが八つある。,There are eight cookies.
+十,N5,1,ten,ジュウ、ジッ、ジュッ,とお、と,十,とお,りんごが十ある。,There are ten apples.
+大,N5,1,"large, big",ダイ、タイ,おお-、おお.きい、-おお.いに,大きい,おお.きい,大きい木がある。,There is a big tree.
+女,N5,1,"woman, female",ジョ、ニョ、ニョウ,おんな、め,女,おんな,女の子がわらう。,The girl laughs.
+山,N5,1,mountain,サン、セン,やま,山,やま,山にのぼる。,I climb the mountain.
+川,N5,1,"stream, river, 3-stroke river radical",セン,かわ,川,かわ,川でさかなをつる。,I fish in the river.
+中,N5,2,"in, inside, middle, mean, center",チュウ,なか、うち、あた.る,中,なか,はこの中に入る。,I go inside the box.
+五,N5,2,five,ゴ,いつ、いつ.つ,五つ,いつ.つ,ほしが五つひかる。,Five stars are shining.
+六,N5,2,six,ロク、リク,む、む.つ、むっ.つ、むい,六つ,むっ.つ,たまごが六つある。,There are six eggs.
+円,N5,2,"circle, yen, round",エン,まる.い、まる、まど、まど.か、まろ.やか,円,えん,円をかきます。,I draw a circle.
+出,N5,2,"exit, leave",シュツ、スイ,で.る、-で、だ.す、-だ.す、い.でる、い.だす,出る,で.る,そとに出る。,I go outside.
+千,N5,2,thousand,セン,ち,千,せん,千人があつまる。,A thousand people gather.
+右,N5,2,right,ウ、ユウ,みぎ,右,みぎ,右にまがります。,Turn to the right.
+四,N5,2,four,シ,よ、よ.つ、よっ.つ、よん,四つ,よっ.つ,たまごが四つある。,There are four eggs.
+土,N5,2,"soil, earth, ground, Turkey",ド、ト,つち,土,つち,土をほる。,I dig the soil.
+天,N5,2,"heavens, sky, imperial",テン,あまつ、あめ、あま-,天気,てんき,きょうは天気がいい。,The weather is nice today.
+子,N5,2,"child, sign of the rat, 11PM-1AM, first sign of Chinese zodiac",シ、ス、ツ,こ、-こ、ね,子,こ,子どもがわらう。,The child laughs.
+小,N5,2,"little, small",ショウ,ちい.さい、こ-、お-、さ-,小さい,ちい.さい,小さい犬がいる。,There is a small dog.
+左,N5,2,left,サ、シャ,ひだり,左,ひだり,左にまがる。,Turn to the left.
+日,N5,2,"day, sun, Japan, counter for days",ニチ、ジツ,ひ、-び、-か,日,ひ,きょうはいい日だ。,Today is a nice day.
+月,N5,2,"month, moon",ゲツ、ガツ,つき,月,つき,月がきれいだ。,The moon is beautiful.
+木,N5,2,"tree, wood",ボク、モク,き、こ-,木,き,木にのぼる。,I climb the tree.
+本,N5,2,"book, present, main, true, real, counter for long cylindrical things",ホン,もと,本,ほん,本をよむ。,I read the book.
+水,N5,2,water,スイ,みず、みず-,水,みず,水をのむ。,I drink water.
+火,N5,2,fire,カ,ひ、-び、ほ-,火,ひ,火がもえている。,The fire is burning.
+白,N5,2,white,ハク、ビャク,しろ、しら-、しろ.い,白,しろ,白がすきです。,I like white.
+万,N5,3,ten thousand,マン、バン,よろず,万,まん,一万円さつを見る。,"Look at the 10,000 yen bill."
+今,N5,3,now,コン、キン,いま,今年,ことし,今年はいそがしい。,This year is busy.
+北,N5,3,north,ホク,きた,北,きた,北から来る風がつめたい。,The wind coming from the north is cold.
+午,N5,3,"noon, sign of the horse, 11AM-1PM, seventh sign of Chinese zodiac",ゴ,うま,午後,ごご,午後に出かける。,Go out in the afternoon.
+半,N5,3,"half, middle, odd number, semi-, part-",ハン,なか.ば,半,はん,三時半に帰る。,Go home at 3:30.
+友,N5,3,friend,ユウ,とも,友,とも,友だちとあそぶ。,Play with a friend.
+外,N5,3,outside,ガイ、ゲ,そと、ほか、はず.す、はず.れる、と-,外,そと,外であそぶ。,Play outside.
+母,N5,3,"mama, mother",ボ,はは、も,母,はは,母とかいものする。,Go shopping with my mother.
+父,N5,3,father,フ,ちち,父,ちち,父とあそぶ。,Play with my father.
+生,N5,3,"life, genuine, birth",セイ、ショウ,い.きる、い.かす、い.ける、う.まれる、うま.れる、う.まれ、うまれ、う.む、お.う、は.える、は.やす、き、なま、なま-、な.る、な.す、む.す、-う,生まれる,う.まれる,赤ちゃんが生まれる。,A baby is born.
+休,N5,4,"rest, day off, retire, sleep",キュウ,やす.む、やす.まる、やす.める,休む,やす.む,いえで休む。,I rest at home.
+先,N5,4,"before, ahead, previous, future, precedence",セン,さき、ま.ず,先,さき,先にいく。,I go ahead.
+名,N5,4,"name, noted, distinguished, reputation",メイ、ミョウ,な、-な,名,な,名まえをかく。,I write my name.
+年,N5,4,"year, counter for years",ネン,とし,年,ねん,一年生になる。,I become a first-grader.
+気,N5,4,"spirit, mind, air, atmosphere, mood",キ、ケ,いき,気,き,気をつけてね。,Be careful.
+男,N5,4,male,ダン、ナン,おとこ、お,男,おとこ,男の子がはしる。,The boy runs.
+百,N5,4,hundred,ヒャク、ビャク,もも,百,ひゃく,百さいまで生きる。,I live to be 100 years old.
+見,N5,4,"see, hopes, chances, idea, opinion, look at, visible",ケン,み.る、み.える、み.せる,見る,み.る,花を見る。,I look at the flower.
+車,N5,4,car,シャ,くるま,車,くるま,車にのる。,I get in the car.
+何,N5,5,what,カ,なに、なん、なに-、なん-,何,なに,これは何ですか。,What is this?
+学,N5,5,"study, learning, science",ガク,まな.ぶ,学ぶ,まな.ぶ,がっこうで学ぶ。,I learn at school.
+来,N5,5,"come, due, next, cause, become",ライ、タイ,く.る、きた.る、きた.す、き.たす、き.たる、き、こ,来る,く.る,友だちが来る。,A friend comes.
+毎,N5,5,every,マイ,ごと、-ごと.に,毎,まい,毎日べんきょうする。,Study every day.
+行,N5,5,"going, journey",コウ、ギョウ、アン,い.く、ゆ.く、-ゆ.き、-ゆき、-い.き、-いき、おこな.う、おこ.なう,行く,い.く,公園に行く。,Go to the park.
+西,N5,5,"west, Spain",セイ、サイ、ス,にし,西,にし,西に行く。,Go west.
+金,N5,5,gold,キン、コン、ゴン,かね、かな-、-がね,金,きん,金メダルをとった。,I won the gold medal.
+雨,N5,5,rain,ウ,あめ、あま-、-さめ,雨,あめ,雨がふっています。,It is raining.
+前,N5,6,"in front, before",ゼン,まえ、-まえ,前,まえ,えきの前でまつ。,Wait in front of the station.
+南,N5,6,south,ナン、ナ,みなみ,南,みなみ,南に行く。,Go south.
+国,N5,6,country,コク,くに,国語,こくご,国語のべんきょうをする。,Study Japanese language.
+後,N5,6,"behind, back, later",ゴ、コウ,のち、うし.ろ、うしろ、あと、おく.れる,午後,ごご,午後に出かける。,Go out in the afternoon.
+東,N5,6,east,トウ,ひがし,東,ひがし,東から日が出る。,The sun rises from the east.
+長,N5,6,"long, leader",チョウ,なが.い、おさ,校長,こうちょう,校長がはなす。,The principal speaks.
+食,N5,6,"eat, food",ショク、ジキ,く.う、く.らう、た.べる、は.む,食べる,た.べる,ごはんを食べる。,Eat a meal.
+時,N5,7,"time, hour",ジ,とき、-どき,時計,とけい,時計を見る。,Look at the clock.
+校,N5,7,"exam, school, printing, proof, correction",コウ、キョウ,,学校,がっこう,学校へいく。,I go to school.
+高,N5,7,"tall, high, expensive",コウ,たか.い、たか、-だか、たか.まる、たか.める,高い,たか.い,山が高い。,The mountain is high.
+話,N5,8,"tale, talk",ワ,はな.す、はなし,話す,はな.す,先生と話す。,Talk with the teacher.
+間,N5,8,"interval, space",カン、ケン,あいだ、ま、あい,間,あいだ,木と木の間を歩く。,Walk between the trees.
+電,N5,8,electricity,デン,,電車,でんしゃ,電車にのる。,I ride the train.
+聞,N5,10,"hear, ask, listen",ブン、モン,き.く、き.こえる,聞く,き.く,音楽を聞く。,Listen to music.
+語,N5,10,"word, speech, language",ゴ,かた.る、かた.らう,国語,こくご,国語のべんきょうをする。,Study Japanese language.
+読,N5,10,read,ドク、トク、トウ,よ.む、-よ.み,読む,よ.む,教科書を読む。,Read the textbook.
+書,N5,16,write,ショ,か.く、-が.き、-がき,書く,か.く,手紙を書く。,Write a letter.
+力,N4,1,"power, strength",リョク、リキ、リイ,ちから,力,ちから,力もちだ。,I am a strong person.
+口,N4,1,mouth,コウ、ク,くち,口,くち,口をあける。,Open your mouth.
+工,N4,1,"craft, construction",コウ、ク、グ,,工作,こうさく,工作の時間だ。,It's crafts time.
+夕,N4,2,evening,セキ,ゆう,夕,ゆう,夕やけがきれいだ。,The sunset is beautiful.
+手,N4,2,hand,シュ、ズ,て、て-、-て、た-,手,て,手をあらう。,I wash my hands.
+文,N4,2,"sentence, literature, decoration",ブン、モン,ふみ、あや,文,ぶん,文をよむ。,I read the sentence.
+正,N4,2,"correct, justice, righteous",セイ、ショウ,ただ.しい、ただ.す、まさ、まさ.に,正しい,ただ.しい,正しいこたえをかく。,I write the correct answer.
+犬,N4,2,dog,ケン,いぬ、いぬ-,犬,いぬ,犬がはしっている。,The dog is running.
+田,N4,2,"rice field, rice paddy",デン,た,田,た,田でこめをつくる。,I grow rice in the rice field.
+目,N4,2,"eye, class, look, insight, experience, care, favor",モク、ボク,め、-め、ま-,目,め,目をとじる。,I close my eyes.
+立,N4,2,stand up,リツ、リュウ、リットル,た.つ、-た.つ、た.ち-、た.てる、-た.てる、た.て-、たて-、-た.て、-だ.て、-だ.てる,立てる,た.てる,はたを立てる。,I put up the flag.
+元,N4,3,"beginning, origin",ゲン、ガン,もと,元気,げんき,きょうは元気だ。,I am well today.
+公,N4,3,"public, prince, official, governmental",コウ、ク,おおやけ,公,こう,公園でボールをける。,Kick a ball at the park.
+冬,N4,3,winter,トウ,ふゆ,冬,ふゆ,冬になる。,Winter comes.
+切,N4,3,"cut, be sharp",セツ、サイ,き.る、-き.る、き.り、-き.り、-ぎ.り、き.れる、-き.れる、き.れ、-き.れ、-ぎ.れ,切る,き.る,紙を切る。,Cut the paper.
+古,N4,3,old,コ,ふる.い、ふる-、-ふる.す,古い,ふる.い,古い本を読む。,Read an old book.
+台,N4,3,"stand, pedestal, counter for machines/vehicles",ダイ、タイ,うてな、われ、つかさ,台,だい,車が一台ある。,There is one car.
+少,N4,3,"few, little",ショウ,すく.ない、すこ.し,少し,すこ.し,少し休む。,Rest a little.
+広,N4,3,"wide, broad, spacious",コウ,ひろ.い、ひろ.まる、ひろ.める、ひろ.がる、ひろ.げる,広い,ひろ.い,広い海を見る。,Look at the wide sea.
+心,N4,3,"heart, mind, spirit",シン,こころ、-ごころ,心,こころ,心があたたかい。,Warm-hearted.
+方,N4,3,"direction, person, alternative",ホウ,かた、-かた、-がた,方,ほう,右の方を見る。,Look in the direction of the right.
+止,N4,3,"stop, halt",シ,と.まる、-ど.まり、と.める、-と.める、-ど.め、とど.める、とど.め、とど.まる、や.める、や.む、-や.む、よ.す、-さ.す、-さ.し,止める,と.める,車を止める。,Stop the car.
+牛,N4,3,cow,ギュウ,うし,牛,うし,牛が草を食べる。,The cow eats grass.
+用,N4,3,"use, employ, utilise",ヨウ,もち.いる,用,よう,用がある。,I have things to do.
+不,N4,4,"negative, non-",フ、ブ,,不安,ふあん,テストのことが不安だ。,I feel anxious about the test.
+世,N4,4,"world, generation, society, public",セイ、セ、ソウ,よ,世界,せかい,世界地図を見る。,Look at the world map.
+主,N4,4,"main, principle",シュ、ス、シュウ,ぬし、おも、あるじ,主食,しゅしょく,米は主食だ。,Rice is a staple food.
+仕,N4,4,"attend, do",シ、ジ,つか.える,仕事,しごと,父の仕事を見る。,Watch my father's work.
+代,N4,4,"age, generation, substitute",ダイ、タイ,か.わる、かわ.る、かわ.り、か.わり、-がわ.り、-が.わり、か.える、よ、しろ,古代,こだい,古代のはなしをきく。,I hear a story about ancient times.
+写,N4,4,"copy, describe",シャ、ジャ,うつ.す、うつ.る、うつ-、うつ.し,写す,うつ.す,写真を写す。,Take a photo.
+去,N4,4,"leave, gone, past",キョ、コ,さ.る、-さ.る,去年,きょねん,去年、旅行に行った。,I went on a trip last year.
+字,N4,4,"character, letter, word",ジ,あざ、あざな、-な,字,じ,字をれんしゅうする。,I practice writing characters.
+早,N4,4,"early, fast",ソウ、サッ,はや.い、はや、はや-、はや.まる、はや.める、さ-,早い,はや.い,あさは早い。,Mornings are early.
+町,N4,4,"town, village, town",チョウ,まち,町,まち,町をあるく。,I walk through the town.
+花,N4,4,flower,カ、ケ,はな,花,はな,花がさいた。,The flower has bloomed.
+赤,N4,4,red,セキ、シャク,あか、あか-、あか.い、あか.らむ、あか.らめる,赤い,あか.い,赤いふうせんをもつ。,I hold a red balloon.
+足,N4,4,"leg, foot, be sufficient, counter for pairs of footwear",ソク,あし、た.りる、た.る、た.す,足,あし,足であるく。,I walk with my feet.
+会,N4,5,"meeting, meet, party, association, interview, join",カイ、エ,あ.う、あ.わせる、あつ.まる,会う,あ.う,友だちに会う。,Meet a friend.
+体,N4,5,"body, object, reality",タイ、テイ,からだ、かたち,体力,たいりょく,体力がある。,I have stamina.
+作,N4,5,"make, create",サク、サ,つく.る、つく.り、-づく.り,工作,こうさく,工作の時間だ。,It's crafts time.
+兄,N4,5,elder brother,ケイ、キョウ,あに,兄,あに,兄とやきゅうをする。,Play baseball with my older brother.
+同,N4,5,"same, agree, equal",ドウ,おな.じ,同じ,おな.じ,同じ色をえらぶ。,Choose the same color.
+図,N4,5,"map, drawing, plan",ズ、ト,え、はか.る,地図,ちず,地図を見る。,Look at the map.
+多,N4,5,"many, frequent, much",タ,おお.い、まさ.に、まさ.る,多い,おお.い,本が多い。,There are many books.
+弟,N4,5,younger brother,テイ、ダイ、デ,おとうと,弟,おとうと,弟とあそぶ。,Play with my younger brother.
+社,N4,5,"company, firm, office, association, shrine",シャ,やしろ,社,しゃ,父は会社に行く。,My father goes to the company.
+空,N4,5,"empty, sky, void, vacant, vacuum",クウ,そら、あ.く、あ.き、あ.ける、から、す.く、す.かす、むな.しい,空,そら,空はひろい。,The sky is wide.
+考,N4,5,"consider, think over",コウ,かんが.える、かんが.え,考える,かんが.える,よく考える。,Think carefully.
+肉,N4,5,meat,ニク,しし,肉,にく,肉を食べる。,Eat meat.
+自,N4,5,oneself,ジ、シ,みずか.ら、おの.ずから、おの.ずと,自分,じぶん,自分でやってみる。,I'll try it myself.
+色,N4,5,colour,ショク、シキ,いろ,赤色,あかいろ,赤色がすきだ。,I like the color red.
+言,N4,5,say,ゲン、ゴン,い.う、こと,言う,い.う,ありがとうと言う。,"Say ""thank you."""
+走,N4,5,run,ソウ,はし.る,走る,はし.る,公園を走る。,Run in the park.
+近,N4,5,near,キン、コン,ちか.い,近い,ちか.い,公園が近い。,The park is near.
+青,N4,5,"blue, green",セイ、ショウ,あお、あお-、あお.い,青,あお,青がすきです。,I like blue.
+音,N4,5,"sound, noise",オン、イン、-ノン,おと、ね,音,おと,とりの音がきこえます。,I can hear the bird's sound.
+京,N4,6,capital,キョウ、ケイ、キン,みやこ,京,きょう,東京に行く。,Go to Tokyo.
+地,N4,6,"ground, earth",チ、ジ,,土地,とち,土地をかう。,I buy land.
+夜,N4,6,"night, evening",ヤ,よ、よる,夜,よる,夜に星を見る。,Look at the stars at night.
+妹,N4,6,younger sister,マイ,いもうと,妹,いもうと,妹がわらう。,My younger sister laughs.
+姉,N4,6,elder sister,シ,あね、はは,姉,あね,姉と話す。,Talk with my older sister.
+安,N4,6,"relax, cheap, low, quiet, rested, contented, peaceful",アン,やす.い、やす.まる、やす、やす.らか,安心,あんしん,きいて安心する。,I feel relieved to hear it.
+室,N4,6,"room, apartment",シツ,むろ,教室,きょうしつ,教室でまつ。,Wait in the classroom.
+店,N4,6,"store, shop",テン,みせ、たな,店,みせ,店で買う。,Buy at the shop.
+思,N4,6,think,シ,おも.う、おもえら.く、おぼ.す,思う,おも.う,たのしいと思う。,I think it's fun.
+明,N4,6,"bright, light",メイ、ミョウ、ミン,あ.かり、あか.るい、あか.るむ、あか.らむ、あき.らか、あ.ける、-あ.け、あ.く、あ.くる、あ.かす,明るい,あか.るい,明るいへやで本を読む。,Read a book in a bright room.
+有,N4,6,"possess, have, exist",ユウ、ウ,あ.る,有名,ゆうめい,有名なうただ。,It is a famous song.
+歩,N4,6,"walk, counter for steps",ホ、ブ、フ,ある.く、あゆ.む,歩く,ある.く,毎朝歩く。,Walk every morning.
+死,N4,6,"death, die",シ,し.ぬ、し.に-,死ぬ,し.ぬ,魚が死ぬ。,The fish dies.
+海,N4,6,"sea, ocean",カイ,うみ,海,うみ,海でおよぐ。,Swim in the sea.
+画,N4,6,"brush stroke, picture",ガ、カク、エ、カイ,えが.く、かく.する、かぎ.る、はかりごと、はか.る,計画,けいかく,夏休みの計画を立てる。,Make a plan for summer vacation.
+知,N4,6,"know, wisdom",チ,し.る、し.らせる,知る,し.る,答えを知る。,Know the answer.
+私,N4,6,"private, I, me",シ,わたくし、わたし,私,わたし,私は学生です。,I am a student.
+茶,N4,6,tea,チャ、サ,,茶,ちゃ,お茶をのむ。,Drink tea.
+以,N4,7,by means of,イ,もっ.て,以上,いじょう,五百円以上の買い物をする。,I shop for 500 yen or more.
+夏,N4,7,summer,カ、ガ、ゲ,なつ,夏,なつ,夏はあつい。,Summer is hot.
+家,N4,7,"house, home",カ、ケ,いえ、や、うち,家,いえ,家に帰る。,Return home.
+強,N4,7,strong,キョウ、ゴウ,つよ.い、つよ.まる、つよ.める、し.いる、こわ.い,強い,つよ.い,強い風がふく。,A strong wind blows.
+教,N4,7,"teach, faith",キョウ,おし.える、おそ.わる,教える,おし.える,せんせいが教える。,The teacher teaches.
+理,N4,7,"logic, reason, justice",リ,ことわり,理科,りか,理科がすきだ。,I like science.
+紙,N4,7,paper,シ,かみ,紙,かみ,紙をおる。,Fold paper.
+通,N4,7,"pass through, commute",ツウ、ツ,とお.る、とお.り、-とお.り、-どお.り、とお.す、とお.し、-どお.し、かよ.う,通る,とお.る,道を通る。,Pass through the road.
+週,N4,7,week,シュウ,,週,しゅう,今週はいそがしい。,This week is busy.
+風,N4,7,"wind, manner",フウ、フ,かぜ、かざ-、-かぜ,風,かぜ,風がふく。,The wind blows.
+魚,N4,7,fish,ギョ,うお、さかな、-ざかな,金魚,きんぎょ,金魚をかう。,I keep goldfish.
+鳥,N4,7,bird,チョウ,とり,白鳥,はくちょう,白鳥がおよぐ。,A swan swims.
+黒,N4,7,black,コク,くろ、くろ.ずむ、くろ.い,黒い,くろ.い,黒いねこがいる。,There is a black cat.
+住,N4,8,"live, dwell, reside",ジュウ、ヂュウ、チュウ,す.む、す.まう、-ず.まい,住む,す.む,町に住む。,Live in the town.
+医,N4,8,"doctor, medicine",イ,い.やす、い.する、くすし,医者,いしゃ,医者に行く。,Go to the doctor.
+場,N4,8,"location, place",ジョウ、チョウ,ば,場,ば,広場であそぶ。,Play at the plaza.
+朝,N4,8,"morning, period",チョウ,あさ,早朝,そうちょう,早朝におきる。,I get up early in the morning.
+楽,N4,8,"music, comfort, ease",ガク、ラク、ゴウ,たの.しい、たの.しむ、この.む,音楽,おんがく,音楽をきく。,I listen to music.
+研,N4,8,"polish, sharpen, study",ケン,と.ぐ,研究,けんきゅう,動物を研究する。,Research animals.
+究,N4,8,"research, study",キュウ、ク,きわ.める,研究,けんきゅう,動物を研究する。,Research animals.
+答,N4,8,"solution, answer",トウ,こた.える、こた.え,答える,こた.える,しつもんに答える。,Answer the question.
+者,N4,8,"somone, person",シャ,もの,記者,きしゃ,記者がしつもんする。,The reporter asks a question.
+買,N4,8,buy,バイ,か.う,買う,か.う,パンを買う。,Buy bread.
+道,N4,8,"road-way, street, district, journey, course, moral, teachings",ドウ、トウ,みち、いう,道,みち,道を歩く。,Walk the road.
+事,N4,9,"matter, thing, fact",ジ、ズ,こと、つか.う、つか.える,食事,しょくじ,食事をする。,I have a meal.
+使,N4,9,to use,シ,つか.う、つか.い、-つか.い、-づか.い,使う,つか.う,はさみを使う。,Use the scissors.
+売,N4,9,sell,バイ,う.る、う.れる,売る,う.る,花を売る。,Sell flowers.
+屋,N4,9,"house, roof, shop",オク,や,八百屋,やおや,八百屋でやさいをかう。,I buy vegetables at the greengrocer.
+度,N4,9,"degrees, occurrence",ド、ト、タク,たび、-た.い,度,ど,もう一度言う。,Say it one more time.
+持,N4,9,"hold, have",ジ,も.つ、-も.ち、も.てる,持つ,も.つ,かさを持つ。,Hold the umbrella.
+新,N4,9,new,シン,あたら.しい、あら.た、あら-、にい-,新しい,あたら.しい,新しいふでばこを買う。,I buy a new pencil case.
+服,N4,9,clothing,フク,,服,ふく,新しい服を買う。,Buy new clothes.
+物,N4,9,"thing, object, matter",ブツ、モツ,もの、もの-,荷物,にもつ,荷物を持つ。,Carry the luggage.
+界,N4,9,world,カイ,,世界,せかい,世界地図を見る。,Look at the world map.
+発,N4,9,"departure, emit, disclose",ハツ、ホツ,た.つ、あば.く、おこ.る、つか.わす、はな.つ,出発,しゅっぱつ,あさ出発する。,I depart in the morning.
+試,N4,9,"test, try, attempt",シ,こころ.みる、ため.す,試験,しけん,来週、試験を受ける。,Take an exam next week.
+送,N4,9,send,ソウ,おく.る,送る,おく.る,手紙を送る。,Send a letter.
+重,N4,9,"heavy, pile up",ジュウ、チョウ,え、おも.い、おも.り、おも.なう、かさ.ねる、かさ.なる、おも,重い,おも.い,かばんが重い。,The bag is heavy.
+験,N4,9,"verify, test",ケン、ゲン,あかし、しるし、ため.す、ためし,受験,じゅけん,受験にそなえる。,I prepare for the exam.
+始,N4,10,"commence, begin",シ,はじ.める、-はじ.める、はじ.まる,始まる,はじ.まる,授業が始まる。,Class begins.
+業,N4,10,"business, performance",ギョウ、ゴウ,わざ,授業,じゅぎょう,授業を受ける。,Attend a class.
+歌,N4,10,"song, sing",カ,うた、うた.う,歌,うた,歌をうたう。,Sing a song.
+漢,N4,10,china,カン,,漢字,かんじ,漢字を書く。,Write kanji.
+病,N4,10,"ill, sick",ビョウ、ヘイ,や.む、-や.み、やまい,病院,びょういん,病院に行く。,Go to the hospital.
+終,N4,10,"end, finish",シュウ,お.わる、-お.わる、おわ.る、お.える、つい、つい.に,終わる,お.わる,授業が終わる。,Class ends.
+習,N4,10,learn,シュウ、ジュ,なら.う、なら.い,習う,なら.う,字を習う。,Learn characters.
+親,N4,10,"parent, relative, intimacy",シン,おや、おや-、した.しい、した.しむ,親,おや,親がしんぱいする。,My parent worries.
+起,N4,10,"wake, get up",キ,お.きる、お.こる、お.こす、おこ.す、た.つ,起立,きりつ,みんなで起立する。,We all stand up.
+転,N4,10,"revolve, turn around, change",テン,ころ.がる、ころ.げる、ころ.がす、ころ.ぶ、まろ.ぶ、うたた、うつ.る、くる.めく,自転車,じてんしゃ,自転車にのる。,I ride a bicycle.
+運,N4,10,"transport, progress, luck, fate",ウン,はこ.ぶ,運動,うんどう,公園で運動する。,Exercise at the park.
+開,N4,10,"open, unseal",カイ,ひら.く、ひら.き、-びら.き、ひら.ける、あ.く、あ.ける,開く,ひら.く,戸を開く。,Open the door.
+院,N4,10,"institution, school",イン,,病院,びょういん,病院に行く。,Go to the hospital.
+集,N4,10,"gather, meet, congregate",シュウ,あつ.まる、あつ.める、つど.う,集まる,あつ.まる,みんなが集まる。,Everyone gathers.
+飲,N4,10,"drink, smoke, take",イン、オン,の.む、-の.み,飲む,の.む,水を飲む。,Drink water.
+別,N4,11,"separate, another, extra",ベツ,わか.れる、わ.ける,特別,とくべつ,今日は特別な日だ。,Today is a special day.
+味,N4,11,"flavour, taste",ミ,あじ、あじ.わう,意味,いみ,言葉の意味を調べる。,Look up the meaning of the word.
+意,N4,11,"idea, mind, thought",イ,,意思,いし,意思をつたえる。,I convey my intention.
+注,N4,11,"pour, concentrate",チュウ,そそ.ぐ、さ.す、つ.ぐ,注意,ちゅうい,車に注意する。,Be careful of cars.
+洋,N4,11,"ocean, western style",ヨウ,,洋服,ようふく,洋服を着る。,Wear western-style clothes.
+特,N4,11,special,トク,,特別,とくべつ,今日は特別な日だ。,Today is a special day.
+勉,N4,12,exertion,ベン,つと.める,勉強,べんきょう,毎日勉強する。,I study every day.
+動,N4,12,"move, motion, change",ドウ,うご.く、うご.かす,活動,かつどう,活動をはじめる。,We begin the activity.
+員,N4,12,"employee, member",イン,,委員,いいん,学級委員になる。,Become a class committee member.
+待,N4,12,wait,タイ,ま.つ、-ま.ち,待つ,ま.つ,友だちを待つ。,Wait for a friend.
+悪,N4,12,"bad, evil, wrong",アク、オ,わる.い、わる-、あ.し、にく.い、-にく.い、ああ、いずくに、いずくんぞ、にく.む,悪い,わる.い,悪いことをしたら謝る。,Apologize when you do something bad.
+旅,N4,12,"trip, travel",リョ,たび,旅行,りょこう,旅行にでる。,I set out on a trip.
+族,N4,12,"tribe, family",ゾク,,家族,かぞく,家族となかよくする。,I get along with my family.
+着,N4,12,"arrive, wear",チャク、ジャク,き.る、-ぎ、き.せる、-き.せ、つ.く、つ.ける,着る,き.る,服を着る。,Wear clothes.
+野,N4,12,"plains, field, civilian life",ヤ、ショ,の、の-,野,の,野で花をつむ。,Pick flowers in the field.
+問,N4,13,"question, ask, problem",モン,と.う、と.い、とん,問題,もんだい,問題を解く。,Solve the problem.
+料,N4,13,"fee, materials",リョウ,,料理,りょうり,料理をつくる。,I cook a meal.
+映,N4,13,"reflect, reflection, projection",エイ,うつ.る、うつ.す、は.える、-ば.え,映る,うつ.る,鏡に顔が映る。,My face is reflected in the mirror.
+銀,N4,13,silver,ギン,しろがね,銀行,ぎんこう,銀行にお金を入れる。,Deposit money at the bank.
+題,N4,13,"topic, subject",ダイ,,宿題,しゅくだい,宿題をする。,Do homework.
+館,N4,13,"large building, palace",カン,やかた、たて,図書館,としょかん,図書館で本を読む。,Read a book at the library.
+駅,N4,13,station,エキ,,駅,えき,駅で待つ。,Wait at the station.
+帰,N4,15,return,キ,かえ.る、かえ.す、おく.る、とつ.ぐ,帰る,かえ.る,早く帰る。,Go home early.
+建,N4,15,build,ケン、コン,た.てる、た.て、-だ.て、た.つ,建てる,た.てる,空き地に家を建てる。,Build a house on the empty lot.
+春,N4,15,spring,シュン,はる,春,はる,春になる。,Spring comes.
+昼,N4,15,"daytime, noon",チュウ,ひる,昼,ひる,昼にごはんを食べる。,Eat a meal at noon.
+秋,N4,15,autumn,シュウ,あき、とき,秋,あき,秋になる。,Autumn comes.
+英,N4,15,"England, english",エイ,はなぶさ,英語,えいご,毎週、英語を勉強する。,I study English every week.
+計,N4,15,"plot, plan, scheme, measure",ケイ,はか.る、はか.らう,合計,ごうけい,ぜんぶで合計する。,Add up the total.
+飯,N4,15,food,ハン,めし,夕飯,ゆうはん,夕飯を家族で食べる。,Eat dinner together with my family.
+品,N4,16,"goods, refinement, dignity",ヒン、ホン,しな,作品,さくひん,作品を作る。,Make a piece of work.
+急,N4,16,"hurry, sudden",キュウ,いそ.ぐ、いそ.ぎ、せ.く,急ぐ,いそ.ぐ,駅まで急ぐ。,Hurry to the station.
+曜,N4,16,weekday,ヨウ,,曜,よう,日曜日にあそぶ。,Play on Sunday.
+真,N4,16,"true, reality",シン,ま、ま-、まこと,真っ赤,まっか,真っ赤なりんごを買う。,Buy a deep red apple.
+堂,N4,17,"public chamber, hall",ドウ,,講堂,こうどう,講堂に集まる。,Gather in the auditorium.
+借,N4,18,"borrow, rent",シャク,か.りる,借りる,か.りる,図書館で本を借りる。,Borrow a book from the library.
+質,N4,24,"substance, quality, matter",シツ、シチ、チ,たち、ただ.す、もと、わりふ,質問,しつもん,先生に質問する。,Ask the teacher a question.
+貸,N4,27,lend,タイ,か.す、か.し-、かし-,貸す,か.す,本を貸す。,Lend a book.
+才,N3,2,"genius, years old, cubic shaku",サイ,,才,さい,七才になる。,Turn seven years old.
+王,N3,2,"king, rule, magnate",オウ、-ノウ,,王,おう,王さまがいます。,There is a king.
+内,N3,3,"inside, within, between, among, house, home",ナイ、ダイ,うち,内,うち,家の内にいる。,Be inside the house.
+太,N3,3,"thick, plump",タイ、タ,ふと.い、ふと.る,太い,ふと.い,太いえだを見る。,Look at the thick branch.
+市,N3,3,"city, town",シ,いち,市,し,市にすむ。,Live in the city.
+引,N3,3,"pull, tug, quote, refer to",イン,ひ.く、ひ.き、ひ.き-、-び.き、ひ.ける,引く,ひ.く,戸を引く。,Pull the door.
+他,N3,4,"other, another, the others",タ,ほか,他,ほか,他の道を行く。,Take another road.
+号,N3,4,"nickname, number, item, title, pseudonym, name, call",ゴウ,さけ.ぶ、よびな,番号,ばんごう,電話番号を書く。,Write the phone number.
+平,N3,4,"even, flat, peace",ヘイ、ビョウ、ヒョウ,たい.ら、-だいら、ひら、ひら-,平和,へいわ,平和を願う。,Wish for peace.
+打,N3,4,"strike, hit, knock, pound, dozen",ダ、ダアス,う.つ、う.ち-、ぶ.つ,打つ,う.つ,ボールを打つ。,Hit the ball.
+申,N3,4,"have the honor to, sign of the monkey, 3-5PM, ninth sign of Chinese zodiac",シン,もう.す、もう.し-、さる,申す,もう.す,山田と申す。,My name is Yamada.
+石,N3,4,stone,セキ、シャク、コク,いし,石,いし,石をひろう。,I pick up a stone.
+礼,N3,4,"salute, bow, ceremony, thanks, remuneration",レイ、ライ,,礼,れい,礼を言う。,Say thank you.
+耳,N3,4,ear,ジ,みみ,耳,みみ,耳でおとをきく。,I listen to the sound with my ears.
+交,N3,5,"mingle, mixing, association, coming and going",コウ,まじ.わる、まじ.える、ま.じる、まじ.る、ま.ざる、ま.ぜる、-か.う、か.わす、かわ.す、こもごも,交じる,ま.じる,色が交じる。,Colors mix.
+光,N3,5,"ray, light",コウ,ひか.る、ひかり,光,ひかり,光がまぶしい。,The light is dazzling.
+回,N3,5,"-times, round, counter for occurrences",カイ、エ,まわ.る、-まわ.る、-まわ.り、まわ.す、-まわ.す、まわ.し-、-まわ.し、もとお.る、か.える,回る,まわ.る,こまが回る。,The top spins.
+声,N3,5,"voice, sound",セイ、ショウ,こえ、こわ-,声,こえ,大きな声で話す。,Speak in a loud voice.
+当,N3,5,"hit, right, appropriate, himself",トウ,あ.たる、あ.たり、あ.てる、あ.て、まさ.に、まさ.にべし,当たる,あ.たる,ボールが顔に当たる。,The ball hits my face.
+形,N3,5,"shape, form, style",ケイ、ギョウ,かた、-がた、かたち、なり,形,かたち,丸い形をかく。,Draw a round shape.
+米,N3,5,"rice, USA, metre",ベイ、マイ、メエトル,こめ、よね,米,こめ,米を食べる。,Eat rice.
+草,N3,5,"grass, weeds, herbs, pasture, write, draft",ソウ,くさ、くさ-、-ぐさ,草,くさ,草がはえる。,Grass grows.
+両,N3,6,"both, old Japanese coin, counter for carriages (eg, in a train), two",リョウ,てる、ふたつ,両手,りょうて,両手を洗う。,Wash both hands.
+亡,N3,6,"Deceased, The Late, Dying",ボウ、モウ,な.い、な.き-、ほろ.びる、ほろ.ぶ、ほろ.ぼす,亡くなる,な.くなる,祖父が亡くなる。,My grandfather passes away.
+全,N3,6,"whole, entire, all, complete, fulfill",ゼン,まった.く、すべ.て,全国,ぜんこく,全国をたびする。,I travel all over the country.
+化,N3,6,"change, take the form of, influence, enchant, delude, -ization",カ、ケ,ば.ける、ば.かす、ふ.ける、け.する,変化,へんか,天気が変化する。,The weather changes.
+向,N3,6,"yonder, facing, beyond, confront, defy, tend toward, approach",コウ,む.く、む.い、-む.き、む.ける、-む.け、む.かう、む.かい、む.こう、む.こう-、むこ、むか.い,向かう,む.かう,駅に向かう。,Head towards the station.
+曲,N3,6,"bend, music, melody, composition, pleasure, injustice, fault, curve, crooked, perverse, lean",キョク,ま.がる、ま.げる、くま,曲がる,ま.がる,道が曲がる。,The road bends.
+次,N3,6,"next, order, sequence",ジ、シ,つ.ぐ、つぎ,次,つぎ,次の駅で降りる。,Get off at the next station.
+活,N3,6,"lively, resuscitation, being helped, living",カツ,い.きる、い.かす、い.ける,生活,せいかつ,毎日の生活を楽しむ。,Enjoy daily life.
+点,N3,6,"spot, point, mark, speck, decimal point",テン,つ.ける、つ.く、た.てる、さ.す、とぼ.す、とも.す、ぼち,点,てん,テストで百点をとる。,Get 100 points on the test.
+直,N3,6,"straightaway, honesty, frankness, fix, repair",チョク、ジキ、ジカ,ただ.ちに、なお.す、-なお.す、なお.る、なお.き、す.ぐ,直す,なお.す,字を直す。,Correct the character.
+科,N3,6,"department, course, section",カ,,理科,りか,理科がすきだ。,I like science.
+首,N3,6,neck,シュ,くび,首,くび,首をふる。,Shake your head.
+付,N3,7,"adhere, attach, refer to, append",フ,つ.ける、-つ.ける、-づ.ける、つ.け、つ.け-、-つ.け、-づ.け、-づけ、つ.く、-づ.く、つ.き、-つ.き、-つき、-づ.き、-づき,付ける,つ.ける,手紙にシールを付ける。,Attach a sticker to the letter.
+失,N3,7,"lose, error, fault, disadvantage, loss",シツ,うしな.う、う.せる,失礼,しつれい,失礼しました。,Excuse me.
+必,N3,7,"invariably, certain, inevitable",ヒツ,かなら.ず,必死,ひっし,必死ににげる。,I flee desperately.
+未,N3,7,"un-, not yet, hitherto, still, even now, sign of the ram, 1-3PM, eighth sign of Chinese zodiac",ミ、ビ,いま.だ、ま.だ、ひつじ,未来,みらい,未来の夢について話す。,Talk about dreams for the future.
+末,N3,7,"end, close, tip, powder, posterity",マツ、バツ,すえ,週末,しゅうまつ,週末に家族と出かける。,Go out with my family on the weekend.
+欠,N3,7,"lack, gap, fail, yawning radical (no. 76)",ケツ、ケン,か.ける、か.く,欠席,けっせき,熱が出て学校を欠席する。,I have a fever and am absent from school.
+民,N3,7,"people, nation, subjects",ミン,たみ,国民,こくみん,国民みんなでお祝いする。,All the citizens celebrate together.
+由,N3,7,"wherefore, a reason",ユ、ユウ、ユイ,よし、よ.る,理由,りゆう,理由を話す。,Explain the reason.
+組,N3,7,"association, braid, plait, construct, assemble, unite, cooperate, grapple",ソ,く.む、くみ、-ぐみ,組,くみ,二年二組になる。,Become class 2 of grade 2.
+船,N3,7,"ship, boat",セン,ふね、ふな-,船,ふね,船にのる。,Ride a boat.
+記,N3,7,"scribe, account, narrative",キ,しる.す,日記,にっき,日記を書く。,Write a diary.
+雪,N3,7,snow,セツ,ゆき,雪,ゆき,雪がふる。,Snow falls.
+助,N3,8,"help, rescue, assist",ジョ,たす.ける、たす.かる、す.ける、すけ,助ける,たす.ける,友だちを助ける。,Help a friend.
+反,N3,8,anti-,ハン、ホン、タン、ホ,そ.る、そ.らす、かえ.す、かえ.る、-かえ.る,反対,はんたい,意見に反対する。,Oppose the opinion.
+君,N3,8,"old boy, name-suffix",クン,きみ、-ぎみ,君,きみ,君はだれですか。,Who are you?
+対,N3,8,"vis-a-vis, opposite, even, equal, versus, anti-, compare",タイ、ツイ,あいて、こた.える、そろ.い、つれあ.い、なら.ぶ、むか.う,反対,はんたい,意見に反対する。,Oppose the opinion.
+局,N3,8,"bureau, board, office, affair, conclusion, court lady, lady-in-waiting, her apartment",キョク,つぼね,郵便局,ゆうびんきょく,郵便局に行く。,Go to the post office.
+役,N3,8,"duty, war, campaign, drafted labor, office, service, role",ヤク、エキ,,役目,やくめ,係の役目をする。,Carry out the duty of your role.
+所,N3,8,place,ショ,ところ、-ところ、どころ、とこ,近所,きんじょ,近所をさんぽする。,I take a walk in the neighborhood.
+投,N3,8,"throw, discard, abandon, launch into, join, invest in, hurl, give up, sell at a loss",トウ,な.げる、-な.げ,投げる,な.げる,ボールを投げる。,Throw the ball.
+支,N3,8,"Branch, Support, Sustain",シ,ささ.える、つか.える、か.う,支える,ささ.える,家族を支える。,Support one's family.
+数,N3,8,"number, strength, fate, law, figures",スウ、ス、サク、ソク、シュ,かず、かぞ.える、しばしば、せ.める、わずらわ.しい,算数,さんすう,算数がとくいだ。,I'm good at math.
+決,N3,8,"decide, fix, agree upon, appoint",ケツ,き.める、-ぎ.め、き.まる、さ.く,決める,き.める,予定を決める。,Decide the schedule.
+番,N3,8,"turn, number in a series",バン,つが.い,番,ばん,テストで一番になる。,Become number one on the test.
+絵,N3,8,"picture, drawing, painting, sketch",カイ、エ,,絵本,えほん,絵本をよむ。,I read a picture book.
+馬,N3,8,horse,バ,うま、うま-、ま,馬,うま,馬が走る。,The horse runs.
+乗,N3,9,"to ride, to board, to get on",ジョウ、ショウ,の.る、-の.り、の.せる,乗る,の.る,バスに乗る。,Get on the bus.
+予,N3,9,"beforehand, previous, myself, I",ヨ、シャ,あらかじ.め,予想,よそう,天気を予想する。,Predict the weather.
+具,N3,9,"tool, utensil, means, possess, ingredients, counter for armor, suits, sets of furniture",グ,そな.える、つぶさ.に,道具,どうぐ,道具を使う。,Use the tool.
+勝,N3,9,"victory, win, prevail, excel",ショウ,か.つ、-が.ち、まさ.る、すぐ.れる、かつ,勝つ,か.つ,試合に勝つ。,Win the match.
+受,N3,9,"accept, undergo, answer (phone), take, get, catch, receive",ジュ,う.ける、-う.け、う.かる,受ける,う.ける,テストを受ける。,Take the test.
+和,N3,9,"harmony, Japanese style, peace, soften, Japan",ワ、オ、カ,やわ.らぐ、やわ.らげる、なご.む、なご.やか、あ.える,昭和,しょうわ,昭和の写真を見る。,Look at photos from the Showa era.
+定,N3,9,"determine, fix, establish, decide",テイ、ジョウ,さだ.める、さだ.まる、さだ.か,予定,よてい,遠足の予定を立てる。,Make a plan for the field trip.
+実,N3,9,"reality, truth",ジツ、シツ,み、みの.る、まこと、みの、みち.る,実,み,木に実がなる。,Fruit grows on the tree.
+客,N3,9,"guest, visitor, customer, client",キャク、カク,,客,きゃく,お客が来る。,A guest comes.
+泳,N3,9,swim,エイ,およ.ぐ,泳ぐ,およ.ぐ,海で泳ぐ。,Swim in the sea.
+相,N3,9,"inter-, mutual, together, each other, minister of state, councillor, aspect, phase, physiognomy",ソウ、ショウ,あい-,相手,あいて,相手を見る。,Look at your opponent.
+美,N3,9,"beauty, beautiful",ビ、ミ,うつく.しい,美しい,うつく.しい,花が美しい。,The flower is beautiful.
+苦,N3,9,"suffering, trial, worry, hardship, feel bitter, scowl",ク,くる.しい、-ぐる.しい、くる.しむ、くる.しめる、にが.い、にが.る,苦しい,くる.しい,せなかが苦しい。,My back is in pain.
+表,N3,9,"surface, table, chart, diagram",ヒョウ,おもて、-おもて、あらわ.す、あらわ.れる、あら.わす,表,ひょう,表を作る。,Make a chart.
+要,N3,9,"need, main point, essence, pivot, key to",ヨウ,い.る、かなめ,必要,ひつよう,生きるために水は必要だ。,Water is necessary to live.
+談,N3,9,"discuss, talk",ダン,,相談,そうだん,先生に相談する。,Consult the teacher.
+負,N3,9,"defeat, negative, -, minus, bear, owe, assume a responsibility",フ,ま.ける、ま.かす、お.う,負ける,ま.ける,試合に負ける。,Lose the match.
+返,N3,9,"return, answer, fade, repay",ヘン,かえ.す、-かえ.す、かえ.る、-かえ.る,返す,かえ.す,本を返す。,Return the book.
+部,N3,9,"section, bureau, dept, class, copy, part, portion, counter for copies of a newspaper or magazine",ブ,-べ,全部,ぜんぶ,全部食べる。,Eat everything.
+最,N3,10,"utmost, most, extreme",サイ、シュ,もっと.も、つま,最も,もっと.も,この山が最も高い。,This mountain is the highest.
+横,N3,10,"sideways, side, horizontal, width, woof",オウ,よこ,横,よこ,横を見る。,Look to the side.
+求,N3,10,"request, want, wish for, require, demand",キュウ、グ,もと.める,求める,もと.める,友だちに助けを求める。,Ask a friend for help.
+落,N3,10,"fall, drop, come down",ラク,お.ちる、お.ち、お.とす,落ちる,お.ちる,リンゴが落ちる。,The apple falls.
+葉,N3,10,"leaf, plane, lobe, needle, blade, spear, counter for flat things, fragment, piece",ヨウ,は,言葉,ことば,やさしい言葉をつかう。,I use kind words.
+調,N3,10,"tune, tone, meter, key (music), writing style, prepare, exorcise, investigate",チョウ,しら.べる、しら.べ、ととの.う、ととの.える,調べる,しら.べる,図書館で調べる。,Look it up at the library.
+路,N3,10,"path, route, road, distance",ロ、ル,-じ、みち,道路,どうろ,道路を歩く。,Walk on the road.
+速,N3,10,"quick, fast",ソク,はや.い、はや-、はや.める、すみ.やか,速い,はや.い,車が速い。,The car is fast.
+進,N3,10,"advance, proceed, progress",シン,すす.む、すす.める,進む,すす.む,前に進む。,Move forward.
+配,N3,10,"distribute, spouse, exile, rationing",ハイ,くば.る,配る,くば.る,プリントを配る。,Hand out the worksheets.
+酒,N3,10,"sake, alcohol",シュ,さけ、さか-,酒,さけ,父はお酒を飲む。,My father drinks alcohol.
+頭,N3,10,"head, chief, top",トウ、ズ、ト,あたま、かしら、-がしら、かぶり,頭,あたま,頭がいたい。,My head hurts.
+顔,N3,10,"face, expression",ガン,かお,顔,かお,顔をあらう。,Wash your face.
+鳴,N3,10,"chirp, cry, bark, sound, ring, echo, honk",メイ,な.く、な.る、な.らす,鳴く,な.く,小鳥が元気に鳴く。,The little bird chirps cheerfully.
+争,N3,11,"contend, dispute, argue",ソウ,あらそ.う、いか.でか,競争,きょうそう,運動会で競争をする。,Have a race at the sports day.
+伝,N3,11,"transmit, go along, walk along, follow, report, communicate, legend, tradition",デン、テン,つた.わる、つた.える、つた.う、つだ.う、-づた.い、つて,伝える,つた.える,手紙で気持ちを伝える。,Convey your feelings in a letter.
+位,N3,11,"rank, grade, throne, crown, about, some",イ,くらい、ぐらい,位,くらい,十分位待つ。,Wait for about ten minutes.
+便,N3,11,"convenience, post",ベン、ビン,たよ.り,郵便局,ゆうびんきょく,郵便局に行く。,Go to the post office.
+働,N3,11,work,ドウ,はたら.く,働く,はたら.く,父は工場で働く。,My father works at a factory.
+共,N3,11,"together, both, neither, all, and, alike, with",キョウ,とも、とも.に、-ども,共通,きょうつう,二人の意見には共通点がある。,The two opinions have something in common.
+初,N3,11,"first time, beginning",ショ,はじ.め、はじ.めて、はつ、はつ-、うい-、-そ.める、-ぞ.め,初め,はじ.め,春の初めに桜がさく。,Cherry blossoms bloom at the beginning of spring.
+利,N3,11,"profit, advantage, benefit",リ,き.く,便利,べんり,この道具はとても便利だ。,This tool is very convenient.
+努,N3,11,"toil, diligent, as much as possible",ド,つと.める,努力,どりょく,テストのために努力する。,Make an effort for the test.
+労,N3,11,"labor, thank for, reward for, toil, trouble",ロウ,ろう.する、いたわ.る、いた.ずき、ねぎら、つか.れる、ねぎら.う,苦労,くろう,母は苦労しながら働く。,My mother works while enduring hardship.
+命,N3,11,"fate, command, decree, destiny, life, appoint",メイ、ミョウ,いのち,命,いのち,命を大切にする。,Value life.
+好,N3,11,"like something, pleasing",コウ,この.む、す.く、よ.い、い.い,好き,す.き,妹はサッカーが好きだ。,My little sister likes soccer.
+成,N3,11,"turn into, become, get, grow, elapse, reach",セイ、ジョウ,な.る、な.す、-な.す,完成,かんせい,絵がついに完成する。,The picture is finally completed.
+戦,N3,11,"war, battle, match",セン,いくさ、たたか.う、おのの.く、そよ.ぐ、わなな.く,戦う,たたか.う,二つのチームが戦う。,The two teams compete.
+指,N3,11,"finger, point to, indicate, put into, play (chess), measure (ruler)",シ,ゆび、さ.す、-さ.し,指,ゆび,指をけがする。,I hurt my finger.
+放,N3,11,"set free, release, fire, shoot, emit, banish, liberate",ホウ,はな.す、-っぱな.し、はな.つ、はな.れる、こ.く、ほう.る,放す,はな.す,鳥を放す。,Release the bird.
+昔,N3,11,"once upon a time, antiquity, old times",セキ、シャク,むかし,昔,むかし,昔の話をする。,Talk about the old days.
+神,N3,11,"gods, mind, soul",シン、ジン,かみ、かん-、こう-,神社,じんじゃ,神社にお参りする。,I visit the shrine.
+老,N3,11,"old man, old age, grow old",ロウ,お.いる、ふ.ける,老人,ろうじん,電車で老人に席をゆずる。,Give up my seat for an elderly person on the train.
+育,N3,11,"bring up, grow up, raise, rear",イク,そだ.つ、そだ.ち、そだ.てる、はぐく.む,体育,たいいく,体育がすきだ。,I like physical education.
+良,N3,11,"good, pleasing, skilled",リョウ,よ.い、-よ.い、い.い、-い.い,良い,よ.い,今日の天気は良い。,Today's weather is good.
+追,N3,11,"chase, drive away, follow, pursue, meanwhile",ツイ,お.う,追う,お.う,犬がねこを追う。,The dog chases the cat.
+合,N3,12,"fit, suit, join",ゴウ、ガッ、カッ,あ.う、-あ.う、あ.い、あい-、-あ.い、-あい、あ.わす、あ.わせる、-あ.わせる,合計,ごうけい,ぜんぶで合計する。,Add up the total.
+商,N3,12,"make a deal, selling, dealing in, merchant",ショウ,あきな.う,商店,しょうてん,商店で買い物する。,Shop at the store.
+寒,N3,12,cold,カン,さむ.い,寒い,さむ.い,冬は寒い。,Winter is cold.
+庭,N3,12,"courtyard, garden, yard",テイ,にわ,庭,にわ,庭で遊ぶ。,Play in the yard.
+息,N3,12,"breath, respiration, son, interest (on money)",ソク,いき,息,いき,深く息をする。,Take a deep breath.
+期,N3,12,"period, time, date, term",キ、ゴ,,学期,がっき,一学期が始まる。,The first term begins.
+歯,N3,12,"tooth, cog",シ,よわい、は、よわ.い、よわい.する,虫歯,むしば,虫歯がいたい。,My cavity hurts.
+流,N3,12,"current, a sink, flow, forfeit",リュウ、ル,なが.れる、なが.れ、なが.す、-なが.す,流れる,なが.れる,川が流れる。,The river flows.
+消,N3,12,"extinguish, blow out, turn off, neutralize, cancel",ショウ,き.える、け.す,消える,き.える,火が消える。,The fire goes out.
+深,N3,12,"deep, heighten, intensify, strengthen",シン,ふか.い、-ぶか.い、ふか.まる、ふか.める、み-,深い,ふか.い,海は深い。,The sea is deep.
+港,N3,12,harbor,コウ,みなと,港,みなと,港に船がある。,There is a boat at the harbor.
+球,N3,12,"ball, sphere",キュウ,たま,野球,やきゅう,野球をする。,I play baseball.
+登,N3,12,"ascend, climb up",トウ、ト、ドウ、ショウ、チョウ,のぼ.る、あ.がる,登る,のぼ.る,山に登る。,Climb the mountain.
+都,N3,12,"metropolis, capital",ト、ツ,みやこ,都会,とかい,都会に住む。,Live in the city.
+陽,N3,12,"sunshine, yang principle, positive, male, heaven, daytime",ヨウ,ひ,太陽,たいよう,太陽がのぼる。,The sun rises.
+宿,N3,13,"inn, lodging, dwell, lodge, be pregnant, home, dwelling",シュク,やど、やど.る、やど.す,宿題,しゅくだい,宿題をする。,Do homework.
+情,N3,13,"Feelings, Emotion, Passion",ジョウ、セイ,なさ.け,愛情,あいじょう,愛情をそそぐ。,I pour out affection.
+想,N3,13,"concept, think, idea, thought",ソウ、ソ,おも.う,感想,かんそう,本の感想を話す。,Talk about your impressions of the book.
+感,N3,13,"emotion, feeling, sensation",カン,,感想,かんそう,本の感想を話す。,Talk about your impressions of the book.
+暗,N3,13,"darkness, disappear",アン,くら.い、くら.む、くれ.る,暗算,あんざん,暗算がとくいだ。,I am good at mental arithmetic.
+様,N3,13,"Esq., way, manner, situation, polite suffix",ヨウ、ショウ,さま、さん,神様,かみさま,神様にいのる。,Pray to God.
+殺,N3,13,"kill, murder, butcher, slice off, split, diminish, reduce, spoil",サツ、サイ、セツ,ころ.す、-ごろ.し、そ.ぐ,殺す,ころ.す,虫を殺す。,Kill a bug.
+然,N3,13,"sort of thing, so, if so, in that case, well",ゼン、ネン,しか、しか.り、しか.し、さ,自然,しぜん,自然を大切にする。,Cherish nature.
+熱,N3,13,"heat, temperature, fever, mania, passion",ネツ,あつ.い,熱い,あつ.い,スープがとても熱い。,The soup is very hot.
+疑,N3,13,"Doubt, Distrust, Be Suspicious",ギ,うたが.う,疑う,うたが.う,友だちの話を疑う。,Doubt my friend's story.
+皆,N3,13,"All, Everything",カイ,みな、みんな,皆,みな,皆で協力する。,Cooperate all together.
+福,N3,13,"blessing, fortune, luck, wealth",フク,,幸福,こうふく,みんなの幸福をいのる。,Pray for everyone's happiness.
+選,N3,13,"elect, select, choose, prefer",セン,えら.ぶ,選ぶ,えら.ぶ,好きな色を選ぶ。,Choose your favorite color.
+願,N3,13,"petition, request, vow, wish, hope",ガン,ねが.う、-ねがい,願う,ねが.う,世界の平和を願う。,Wish for world peace.
+例,N3,14,"example, custom, usage, precedent",レイ,たと.える,例,れい,先生が例を挙げて話す。,The teacher speaks by giving an example.
+参,N3,14,"nonplussed, three, going, coming, visiting, visit, be defeated, die",サン、シン,まい.る、まい-、まじわる、みつ,参考,さんこう,本を参考にする。,I use the book as a reference.
+完,N3,14,"perfect, completion, end",カン,,完成,かんせい,絵がついに完成する。,The picture is finally completed.
+念,N3,14,"wish, sense, idea, thought, feeling, desire, attention",ネン,,記念,きねん,写真をとって記念にする。,Take a photo as a memento.
+性,N3,14,"Sex, Gender, Nature",セイ、ショウ,さが,性格,せいかく,明るい性格だ。,Have a cheerful personality.
+折,N3,14,"fold, break, fracture, bend, yield, submit",セツ、シャク,お.る、おり、お.り、-お.り、お.れる,折る,お.る,色紙を半分に折る。,Fold the colored paper in half.
+望,N3,14,"ambition, full moon, hope, desire, aspire to, expect",ボウ、モウ,のぞ.む、もち,希望,きぼう,将来に希望を持つ。,Have hope for the future.
+束,N3,14,"bundle, sheaf, ream, tie in bundles, govern, manage, control",ソク,たば、たば.ねる、つか、つか.ねる,束,たば,花を一つの束にする。,Make the flowers into one bundle.
+格,N3,14,"Status, Rank, Capacity",カク、コウ、キャク、ゴウ,,価格,かかく,品物の価格を調べる。,Check the price of the item.
+残,N3,14,"remainder, leftover, balance",ザン、サン,のこ.る、のこ.す、そこな.う、のこ.り,残る,のこ.る,お皿にご飯が残る。,Rice is left over on the plate.
+約,N3,14,"promise, approximately, shrink",ヤク,つづ.まる、つづ.める、つづま.やか,予約,よやく,せきを予約する。,I reserve a seat.
+能,N3,14,"Ability, Talent, Skill",ノウ,よ.く,可能,かのう,それは可能だ。,That is possible.
+術,N3,14,"Art, Technique, Skill",ジュツ,すべ,芸術,げいじゅつ,姉は芸術が好きだ。,My older sister likes art.
+信,N3,15,"faith, truth, fidelity, trust",シン,,自信,じしん,テストの前に自信を持つ。,Have confidence before the test.
+列,N3,15,"file, row, rank, tier, column",レツ、レ,,行列,ぎょうれつ,店の前に行列ができる。,A line forms in front of the shop.
+単,N3,15,"simple, one, single, merely",タン,ひとえ,単語,たんご,英語の単語を十こ覚える。,Memorize ten English words.
+変,N3,15,"unusual, change, strange",ヘン,か.わる、か.わり、か.える,変化,へんか,天気が変化する。,The weather changes.
+夫,N3,15,"husband, man",フ、フウ、ブ,おっと、それ,夫,おっと,姉の夫が家に来る。,My older sister's husband comes to our house.
+式,N3,15,"style, ceremony, rite, function, method, system, form, expression",シキ,,入学式,にゅうがくしき,入学式に出る。,Attend the entrance ceremony.
+昨,N3,15,"yesterday, previous",サク,,昨年,さくねん,昨年、家族で旅行した。,"Last year, my family took a trip."
+晩,N3,15,"Nightfall, Night",バン,,今晩,こんばん,今晩は星がきれいだ。,The stars are beautiful this evening.
+晴,N3,15,clear up,セイ,は.れる、は.れ、は.れ-、-ば.れ、は.らす,晴れる,は.れる,空が晴れる。,The sky clears up.
+法,N3,15,"method, law, rule, principle, model, system",ホウ、ハッ、ホッ、フラン,のり,方法,ほうほう,新しい方法を考える。,Think of a new method.
+猫,N3,15,Cat,ビョウ,ねこ,猫,ねこ,猫が鳴く。,The cat meows.
+係,N3,16,"person in charge, connection, duty, concern oneself",ケイ,かか.る、かかり、-がかり、かか.わる,関係,かんけい,二つは関係がある。,The two are related.
+危,N3,16,"Dangerous, Fear, Uneasy",キ,あぶ.ない、あや.うい、あや.ぶむ,危険,きけん,危険な場所に行かない。,Don't go to a dangerous place.
+取,N3,16,"take, fetch, take up",シュ,と.る、と.り、と.り-、とり、-ど.り,取る,と.る,本を取る。,Take the book.
+園,N3,16,"park, garden, yard, farm",エン,その,園,えん,公園であそぶ。,Play at the park.
+存,N3,16,"Exist, Suppose, Be Aware Of",ソン、ゾン,ながら.える、あ.る、たも.つ、と.う,存在,そんざい,宇宙人の存在を考える。,Think about the existence of aliens.
+守,N3,16,"guard, protect, defend, obey",シュ、ス,まも.る、まも.り、もり、-もり、かみ,守る,まも.る,ルールを守る。,Follow the rules.
+幸,N3,16,"happiness, blessing, fortune",コウ,さいわ.い、さち、しあわ.せ,幸せ,しあわ.せ,とても幸せだ。,I am very happy.
+政,N3,16,"Politics, Government",セイ、ショウ,まつりごと、まん,政府,せいふ,政府がきめる。,The government decides.
+治,N3,16,"reign, be at peace, calm down, subdue, quell, govt, cure, heal, rule, conserve",ジ、チ,おさ.める、おさ.まる、なお.る、なお.す,治る,なお.る,薬をのんで病気が治る。,Take medicine and the illness heals.
+留,N3,16,"Detain, Fasten, Halt",リュウ、ル,と.める、と.まる、とど.める、とど.まる、るうぶる,留守,るす,母は留守だ。,My mother is out.
+笑,N3,16,laugh,ショウ,わら.う、え.む,笑う,わら.う,その話を聞いてみんなが笑う。,Everyone laughs upon hearing that story.
+箱,N3,16,"box, chest, case, bin, railway car",ソウ,はこ,箱,はこ,箱を開ける。,Open the box.
+辞,N3,16,"resign, word, term, expression",ジ,や.める、いな.む,辞書,じしょ,分からない言葉を辞書で調べる。,Look up an unknown word in the dictionary.
+遠,N3,16,"distant, far",エン、オン,とお.い,遠い,とお.い,学校まで遠い。,School is far.
+関,N3,16,"connection, barrier, gateway, involve, concerning",カン,せき、-ぜき、かか.わる、からくり、かんぬき,関係,かんけい,二つは関係がある。,The two are related.
+険,N3,16,"Precipitous, Inaccessible Place, Impregnable Position",ケン,けわ.しい,危険,きけん,危険な場所に行かない。,Don't go to a dangerous place.
+面,N3,16,"mask, face, features, surface",メン、ベン,おも、おもて、つら,地面,じめん,地面にすわる。,I sit on the ground.
+側,N3,17,"side, lean, oppose, regret",ソク,かわ、がわ、そば,側,がわ,道の右側を歩く。,Walk on the right side of the road.
+原,N3,17,"meadow, original, primitive, field, plain, prairie, tundra, wilderness",ゲン,はら,草原,くさはら,草原をはしる。,I run across the grassland.
+喜,N3,17,"rejoice, take pleasure in",キ,よろこ.ぶ、よろこ.ばす,喜ぶ,よろこ.ぶ,プレゼントをもらって喜ぶ。,Be glad to receive a present.
+因,N3,17,"Cause, Factor, Be Associated With",イン,よ.る、ちな.む,原因,げんいん,事故の原因を調べる。,Investigate the cause of the accident.
+官,N3,17,"bureaucrat, the government",カン,,警官,けいかん,警官が道を教えてくれる。,A police officer shows me the way.
+察,N3,17,"guess, presume, surmise, judge, understand",サツ,,観察,かんさつ,理科の時間に虫を観察する。,Observe insects during science class.
+席,N3,17,"seat, mat, occasion, place",セキ,むしろ,欠席,けっせき,熱が出て学校を欠席する。,I have a fever and am absent from school.
+常,N3,17,"Usual, Ordinary, Normal",ジョウ,つね、とこ-,日常,にちじょう,日常の生活を大切にする。,Value one's everyday life.
+悲,N3,17,"jail cell, grieve, sad, deplore, regret",ヒ,かな.しい、かな.しむ,悲しい,かな.しい,とても悲しい。,I am very sad.
+愛,N3,17,"love, affection, favourite",アイ,いと.しい、かな.しい、め.でる、お.しむ、まな,愛,あい,家族の愛を感じる。,I feel my family's love.
+敗,N3,17,"failure, defeat, reversal",ハイ,やぶ.れる,失敗,しっぱい,計画は失敗する。,The plan fails.
+果,N3,17,"fruit, reward, carry out, achieve, complete, end, finish, succeed",カ,は.たす、はた.す、-は.たす、は.てる、-は.てる、は.て,果たす,は.たす,兄は約束を果たす。,My older brother fulfills his promise.
+薬,N3,17,medicine,ヤク,くすり,薬,くすり,薬を飲む。,Take medicine.
+覚,N3,17,"memorize, learn, remember, awake, sober up",カク,おぼ.える、さ.ます、さ.める、さと.る,覚える,おぼ.える,新しい漢字を覚える。,Memorize new kanji.
+説,N3,17,"rumour, opinion, theory",セツ、ゼイ,と.く,説明,せつめい,先生が問題の説明をする。,The teacher explains the problem.
+識,N3,17,"Discriminating, Know, Write",シキ,し.る、しる.す,知識,ちしき,知識を増やす。,Increase one's knowledge.
+警,N3,17,"Admonish, Commandment",ケイ,いまし.める,警官,けいかん,警官が道を教えてくれる。,A police officer shows me the way.
+非,N3,17,"Un-, Mistake, Negative",ヒ,あら.ず,非常口,ひじょうぐち,非常口を確認する。,Check the emergency exit.
+告,N3,18,"revelation, tell, inform, announce",コク,つ.げる,申告,しんこく,ぜいきんを申告する。,I declare taxes.
+報,N3,18,"Report, News, Reward",ホウ,むく.いる,報告,ほうこく,結果を報告する。,Report the results.
+座,N3,18,"Squat, Seat, Cushion",ザ,すわ.る,座る,すわ.る,いすに座る。,Sit on the chair.
+忘,N3,18,Forget,ボウ,わす.れる,忘れる,わす.れる,かさを忘れる。,Forget my umbrella.
+洗,N3,18,wash,セン,あら.う,洗う,あら.う,手を洗う。,Wash my hands.
+煙,N3,18,Smoke,エン,けむ.る、けむり、けむ.い,煙い,けむ.い,たき火の近くは煙い。,It's smoky near the bonfire.
+種,N3,18,"species, kind, class, variety, seed",シュ,たね、-ぐさ,種,たね,花だんに花の種をまく。,Sow flower seeds in the flowerbed.
+等,N3,18,"etc., and so forth, class (first), quality, equal, similar",トウ,ひと.しい、など、-ら,等,など,犬や猫等がいる。,"There are dogs, cats, and so on."
+許,N3,18,"Permit, Approve",キョ,ゆる.す、もと,許す,ゆる.す,母が外出を許す。,Mother allows me to go out.
+達,N3,18,"accomplished, reach, arrive, attain",タツ、ダ,-たち,発達,はったつ,毎日練習して体が発達する。,Practice every day and your body develops.
+静,N3,18,quiet,セイ、ジョウ,しず-、しず.か、しず.まる、しず.める,静か,しず.か,図書館の中は静かだ。,It is quiet inside the library.
+類,N3,18,"sort, kind, variety, class, genus",ルイ,たぐ.い,種類,しゅるい,この店には花の種類が多い。,This shop has many kinds of flowers.
+加,N3,19,"add, addition, increase, join, include, Canada",カ,くわ.える、くわ.わる,追加,ついか,ごはんを追加する。,I order extra rice.
+容,N3,19,"Contain, Form, Looks",ヨウ,い.れる,内容,ないよう,本の内容を説明する。,Explain the content of the book.
+徒,N3,19,"junior, emptiness, vanity, futility, uselessness, ephemeral thing, gang, set, party, people",ト,いたずら、あだ,徒歩,とほ,学校まで徒歩で行く。,Go to school on foot.
+得,N3,19,"gain, get, find, earn, acquire, can, may, able to, profit, advantage, benefit",トク,え.る、う.る,拾得,しゅうとく,拾得ぶつをとどける。,I report a found item.
+忙,N3,19,"Busy, Occupied, Restless",ボウ、モウ,いそが.しい、せわ.しい、おそ.れる、うれえるさま,忙しい,いそが.しい,毎日忙しい。,I am busy every day.
+易,N3,19,"Easy, Ready To, Simple",エキ、イ,やさ.しい、やす.い,易しい,やさ.しい,この問題は易しい。,This problem is easy.
+続,N3,19,"continue, series, sequel",ゾク、ショク、コウ、キョウ,つづ.く、つづ.ける、つぐ.ない,続く,つづ.く,雨が三日も続く。,The rain continues for three days.
+若,N3,19,"Young, If, Perhaps",ジャク、ニャク、ニャ,わか.い、わか-、も.しくわ、も.し、も.しくは、ごと.し,若い,わか.い,若い先生が来た。,A young teacher came.
+財,N3,19,"Property, Money, Wealth",ザイ、サイ、ゾク,たから,財布,さいふ,財布を落とす。,Drop one's wallet.
+連,N3,19,"take along, lead, join, connect, party, gang, clique",レン,つら.なる、つら.ねる、つ.れる、-づ.れ,連休,れんきゅう,連休に家族で旅行する。,Travel with family during the consecutive holidays.
+余,N3,20,"Too Much, Myself, Surplus",ヨ,あま.る、あま.り、あま.す、あんま.り,余る,あま.る,時間が余る。,There is time left over.
+倒,N3,20,"Overthrow, Fall, Collapse",トウ,たお.れる、-だお.れ、たお.す、さかさま、さかさ、さかしま,倒れる,たお.れる,強い風で木が倒れる。,The tree falls over in the strong wind.
+困,N3,20,"Quandary, Become Distressed, Annoyed",コン,こま.る,困る,こま.る,お金がなくて困る。,I'm troubled because I have no money.
+在,N3,20,"Exist, Outskirts, Suburbs",ザイ,あ.る,現在,げんざい,現在の時こくを知る。,Know the current time.
+夢,N3,20,"Dream, Vision, Illusion",ム、ボウ,ゆめ、ゆめ.みる、くら.い,夢,ゆめ,将来の夢を語る。,Talk about one's future dream.
+妻,N3,20,"Wife, Spouse",サイ,つま,妻,つま,おじさんの妻はやさしい。,My uncle's wife is kind.
+害,N3,20,"harm, injury",ガイ,,害虫,がいちゅう,畑に害虫がいる。,There are pests in the field.
+機,N3,20,"mechanism, opportunity, occasion, machine, airplane",キ,はた,機械,きかい,工場に機械がある。,There is a machine in the factory.
+犯,N3,20,"Crime, Sin, Offense",ハン、ボン,おか.す,犯人,はんにん,犯人を見つける。,Find the culprit.
+産,N3,20,"products, give birth",サン,う.む、う.まれる、うぶ-、む.す,産まれる,う.まれる,近所で赤ちゃんが産まれる。,A baby is born in the neighborhood.
+確,N3,20,"Assurance, Firm, Tight",カク、コウ,たし.か、たし.かめる,確かめる,たし.かめる,答えを確かめる。,Check the answer.
+経,N3,20,"Sutra, Longitude, Pass Thru",ケイ、キョウ、キン,へ.る、た.つ、たていと、はか.る、のり,経験,けいけん,外国でよい経験をする。,Have a good experience abroad.
+罪,N3,20,"Guilt, Sin, Crime",ザイ,つみ,罪,つみ,自分の罪を認める。,Admit one's own wrongdoing.
+論,N3,20,"Argument, Discourse",ロン,,議論,ぎろん,クラスで議論する。,Have a discussion in class.
+議,N3,20,"deliberation, consultation, debate, consideration",ギ,,会議,かいぎ,先生たちが会議に出る。,The teachers attend a meeting.
+難,N3,20,"Difficult, Impossible, Trouble",ナン,かた.い、-がた.い、むずか.しい、むづか.しい、むつか.しい、-にく.い,難しい,むずか.しい,この問題は難しい。,This problem is difficult.
+飛,N3,20,"fly, skip (pages), scatter",ヒ,と.ぶ、と.ばす、-と.ばす,飛行機,ひこうき,初めて飛行機に乗る。,Ride an airplane for the first time.
+件,N3,21,"Affair, Case, Matter",ケン,くだん,事件,じけん,事件が起きる。,An incident occurs.
+任,N3,21,"Responsibility, Duty, Term",ニン,まか.せる、まか.す,任せる,まか.せる,仕事を任せる。,Entrust someone with the work.
+判,N3,21,"Judgement, Signature, Stamp",ハン、バン,わか.る,判断,はんだん,自分で判断する。,Judge for oneself.
+制,N3,21,"System, Law, Rule",セイ,,制服,せいふく,制服をきる。,I wear a uniform.
+務,N3,21,"Task, Duties",ム,つと.める,務める,つと.める,委員長を務める。,Serve as class president.
+増,N3,21,"Increase, Add, Augment",ゾウ,ま.す、ま.し、ふ.える、ふ.やす,増える,ふ.える,人口が増える。,The population increases.
+断,N3,21,"Severance, Decline, Refuse",ダン,た.つ、ことわ.る、さだ.める,断念,だんねん,計画を断念する。,I give up the plan.
+権,N3,21,"Authority, Power, Rights",ケン、ゴン,おもり、かり、はか.る,人権,じんけん,人権を守る。,Protect human rights.
+済,N3,21,"Settle (debt, Etc.), Relieve (burden), Finish",サイ、セイ,す.む、-ず.み、-ずみ、す.まない、す.ます、-す.ます、すく.う、な.す、わたし、わた.る,済む,す.む,しごとが済む。,The work is finished.
+解,N3,21,"Unravel, Notes, Key",カイ、ゲ,と.く、と.かす、と.ける、ほど.く、ほど.ける、わか.る、さと.る,解く,と.く,問題を解く。,Solve the problem.
+認,N3,21,"Acknowledge, Witness, Discern",ニン,みと.める、したた.める,認める,みと.める,自分のまちがいを認める。,Admit my own mistake.
+責,N3,21,"Blame, Condemn, Censure",セキ,せ.める,責める,せ.める,失敗した友達を責める。,Blame a friend for their failure.
+資,N3,21,"Assets, Resources, Capital",シ,,資料,しりょう,資料を集める。,Gather materials/data.
+際,N3,21,"Occasion, Side, Edge",サイ,きわ、-ぎわ,国際,こくさい,国際大会に出る。,Participate in an international competition.
+値,N3,22,"Price, Cost, Value",チ,ね、あたい,値,ね,値が上がる。,The price goes up.
+吸,N3,22,"Suck, Imbibe, Inhale",キュウ,す.う,吸う,す.う,深く空気を吸う。,Breathe in the air deeply.
+寝,N3,22,"Lie Down, Sleep, Rest",シン,ね.る、ね.かす、い.ぬ、みたまや、や.める,寝る,ね.る,早く寝る。,I go to bed early.
+状,N3,22,"Status Quo, Conditions, Circumstances",ジョウ,,年賀状,ねんがじょう,お正月に年賀状を書く。,Write New Year's cards for the new year.
+示,N3,22,"Show, Indicate, Point Out",ジ、シ,しめ.す,示す,しめ.す,地図で道を示す。,Show the way on a map.
+置,N3,22,"placement, put, set, deposit, leave behind, keep, employ, pawn",チ,お.く、-お.き,置く,お.く,つくえの上に本を置く。,Put the book on the desk.
+観,N3,22,"outlook, look, appearance, condition, view",カン,み.る、しめ.す,観光,かんこう,家族で観光する。,Go sightseeing with the family.
+費,N3,22,"expense, cost, spend, consume, waste",ヒ,つい.やす、つい.える,費用,ひよう,旅行の費用を計算する。,Calculate the travel cost.
+過,N3,22,"Overdo, Exceed, Go Beyond",カ,す.ぎる、-す.ぎる、-す.ぎ、す.ごす、あやま.つ、あやま.ち、よ.ぎる,過ぎる,す.ぎる,時間が過ぎる。,Time passes.
+備,N3,23,"Equip, Provision, Preparation",ビ,そな.える、そな.わる、つぶさ.に,準備,じゅんび,遠足の準備をする。,Prepare for the field trip.
+優,N3,23,"Tenderness, Excel, Surpass",ユウ、ウ,やさ.しい、すぐ.れる、まさ.る,優しい,やさ.しい,母は優しい。,My mother is kind.
+割,N3,23,"Proportion, Comparatively, Divide",カツ,わ.る、わり、わ.り、わ.れる、さ.く,割る,わ.る,皿を割る。,Break the plate.
+収,N3,23,"Income, Obtain, Reap",シュウ,おさ.める、おさ.まる,収入,しゅうにゅう,毎月の収入を計算する。,Calculate the monthly income.
+呼,N3,23,"Call, Call Out To, Invite",コ,よ.ぶ,呼ぶ,よ.ぶ,名前を呼ぶ。,Call someone's name.
+宅,N3,23,"Home, House, Residence",タク,,自宅,じたく,自宅で勉強する。,Study at home.
+師,N3,23,"Expert, Teacher, Master",シ,いくさ,漁師,りょうし,父は漁師だ。,My father is a fisherman.
+演,N3,23,"Performance, Act, Play",エン,,演奏,えんそう,ピアノを演奏する。,Perform on the piano.
+現,N3,23,"Present, Existing, Actual",ゲン,あらわ.れる、あらわ.す、うつつ、うつ.つ,現れる,あらわ.れる,星が空に現れる。,Stars appear in the sky.
+職,N3,23,"Post, Employment, Work",ショク、ソク,,職業,しょくぎょう,将来の職業を考える。,Think about one's future occupation.
+規,N3,23,"Standard, Measure",キ,,規則,きそく,学校の規則を守る。,Follow the school rules.
+供,N3,24,"Submit, Offer, Present",キョウ、ク、クウ、グ,そな.える、とも、-ども,子供,こども,子供とあそぶ。,Play with a child.
+差,N3,24,"distinction, difference, variation, discrepancy, margin, balance",サ,さ.す、さ.し,差,さ,二つの数の差を求める。,Find the difference between the two numbers.
+違,N3,24,"Difference, Differ",イ,ちが.う、ちが.い、ちが.える、-ちが.える、たが.う、たが.える,勘違い,かんちが.い,彼は日付を勘違いする。,He mistakes the date.
+与,N3,25,"Bestow, Participate In, Give",ヨ,あた.える、あずか.る、くみ.する、ともに,与える,あた.える,先生が宿題を与える。,The teacher gives out homework.
+候,N3,25,"climate, season, weather",コウ,そうろう,気候,きこう,日本の気候には四季がある。,Japan's climate has four seasons.
+居,N3,25,"Reside, To Be, Exist",キョ、コ,い.る、-い、お.る,居る,い.る,家に居る。,Be at home.
+慣,N3,25,"Accustomed, Get Used To, Become Experienced",カン,な.れる、な.らす,慣れる,な.れる,新しい学校に慣れる。,Get used to the new school.
+抜,N3,25,"Slip Out, Extract, Pull Out",バツ、ハツ、ハイ,ぬ.く、-ぬ.く、ぬ.き、ぬ.ける、ぬ.かす、ぬ.かる,抜く,ぬ.く,くぎを抜く。,Pull out the nail.
+捕,N3,25,"Catch, Capture",ホ,と.らえる、と.らわれる、と.る、とら.える、とら.われる、つか.まえる、つか.まる,捕まえる,つか.まえる,どろぼうを捕まえる。,Catch the thief.
+掛,N3,25,"Hang, Suspend, Depend",カイ、ケイ,か.ける、-か.ける、か.け、-か.け、-が.け、か.かる、-か.かる、-が.かる、か.かり、-が.かり、かかり、-がかり,掛ける,か.ける,壁に絵を掛ける。,Hang a picture on the wall.
+景,N3,25,"scenery, view",ケイ,,景色,けしき,景色がきれいだ。,The scenery is beautiful.
+構,N3,25,"Posture, Build, Pretend",コウ,かま.える、かま.う,構造,こうぞう,建物の構造を調べる。,Examine the structure of the building.
+渡,N3,25,"Transit, Ford, Ferry",ト,わた.る、-わた.る、わた.す,渡る,わた.る,橋を渡る。,Cross the bridge.
+満,N3,25,"full, enough, pride, satisfy",マン、バン,み.ちる、み.つ、み.たす,満足,まんぞく,おいしい食事に満足する。,Be satisfied with the delicious meal.
+限,N3,25,"Limit, Restrict, To Best Of Ability",ゲン,かぎ.る、かぎ.り、-かぎ.り,限る,かぎ.る,使う時間を限る。,Limit the time used.
+突,N3,26,"Stab, Protruding, Thrust",トツ、カ,つ.く,突如,とつじょ,突如、雨が降り出した。,"Suddenly, it started to rain."
+怒,N3,27,"Angry, Be Offended",ド、ヌ,いか.る、おこ.る,怒る,おこ.る,先生が怒る。,The teacher gets angry.
+招,N3,27,"Beckon, Invite, Summon",ショウ,まね.く,招待,しょうたい,パーティーに招待する。,I invite them to the party.
+段,N3,27,"Grade, Steps, Stairs",ダン、タン,,階段,かいだん,階段を上がる。,Go up the stairs.
+痛,N3,27,"Pain, Hurt, Damage",ツウ,いた.い、いた.む、いた.ましい、いた.める,痛い,いた.い,頭が痛い。,My head hurts.
+眠,N3,27,"Sleep, Die, Sleepy",ミン,ねむ.る、ねむ.い,眠る,ねむ.る,ぐっすり眠る。,Sleep soundly.
+給,N3,27,"salary, wage, gift, allow, grant, bestow on",キュウ,たま.う、たも.う、-たま.え,給食,きゅうしょく,学校で給食を食べる。,Eat school lunch.
+腹,N3,27,"Abdomen, Belly, Stomach",フク,はら,腹,はら,腹がすく。,I get hungry.
+訪,N3,27,"Call On, Visit, Look Up",ホウ,おとず.れる、たず.ねる、と.う,訪ねる,たず.ねる,友だちの家を訪ねる。,Visit a friend's house.
+迷,N3,27,"Astray, Be Perplexed, In Doubt",メイ,まよ.う,迷う,まよ.う,道に迷う。,Get lost on the way.
+退,N3,27,"Retreat, Withdraw, Retire",タイ,しりぞ.く、しりぞ.ける、ひ.く、の.く、の.ける、ど.く,早退,そうたい,熱があるので早退する。,I leave school early because I have a fever.
+途,N3,27,"Route, Way, Road",ト,みち,途中,とちゅう,学校に行く途中で雨が降った。,It rained on the way to school.
+靴,N3,27,Shoes,カ,くつ,靴,くつ,新しい靴を買う。,Buy new shoes.
+冷,N3,28,"cool, cold (beer, person), chill",レイ,つめ.たい、ひ.える、ひ.や、ひ.ややか、ひ.やす、ひ.やかす、さ.める、さ.ます,冷たい,つめ.たい,プールの水が冷たい。,The pool water is cold.
+処,N3,28,"Dispose, Manage, Deal With",ショ,ところ、-こ、お.る,処理,しょり,データを処理する。,Process the data.
+婦,N3,28,"Lady, Woman, Wife",フ,よめ,夫婦,ふうふ,あの夫婦は仲がいい。,That couple gets along well.
+程,N3,28,"Extent, Degree, Law",テイ,ほど、-ほど,程,ほど,山まで一時間程歩く。,Walk about an hour to the mountain.
+精,N3,28,"Refined, Ghost, Fairy",セイ、ショウ,しら.げる、くわ.しい,精神,せいしん,精神を強くする。,Strengthen one's spirit.
+絶,N3,28,"Discontinue, Sever, Cut Off",ゼツ,た.える、た.やす、た.つ,絶える,た.える,音が絶える。,The sound ceases.
+娘,N3,29,"Daughter, Girl",ジョウ,むすめ、こ,娘,むすめ,娘が学校に行く。,My daughter goes to school.
+寄,N3,29,"Draw Near, Stop In, Bring Near",キ,よ.る、-よ.り、よ.せる,寄る,よ.る,帰りに店に寄る。,Drop by the shop on the way home.
+怖,N3,29,"Dreadful, Be Frightened, Fearful",フ、ホ,こわ.い、こわ.がる、お.じる、おそ.れる,怖い,こわ.い,夜道は怖い。,The night road is scary.
+恐,N3,29,"Fear, Dread, Awe",キョウ,おそ.れる、おそ.る、おそ.ろしい、こわ.い、こわ.がる,恐ろしい,おそ.ろしい,地震は恐ろしい。,Earthquakes are terrifying.
+杯,N3,29,"Counter For Cupfuls, Wine Glass, Glass",ハイ,さかずき,一杯,いっぱい,水を一杯飲む。,Drink a glass of water.
+積,N3,29,"volume, product (x*y), acreage, contents, pile up, stack, load, amass",セキ,つ.む、-づ.み、つ.もる、つ.もり,積む,つ.む,トラックに荷物を積む。,Load luggage onto the truck.
+婚,N3,30,Marriage,コン,,婚姻,こんいん,婚姻届を提出する。,I submit a marriage registration.
+押,N3,30,"Push, Stop, Check",オウ,お.す、お.し-、お.っ-、お.さえる、おさ.える,押す,お.す,ボタンを押す。,Press the button.
+更,N3,30,"Grow Late, Night Watch, Sit Up Late",コウ,さら、さら.に、ふ.ける、ふ.かす,更ける,ふ.ける,夜が更ける。,The night grows late.
+浮,N3,30,"Floating, Float, Rise To Surface",フ,う.く、う.かれる、う.かぶ、む、う.かべる,浮く,う.く,木の葉が水に浮く。,The leaf floats on the water.
+盗,N3,30,"Steal, Rob, Pilfer",トウ,ぬす.む、ぬす.み,盗む,ぬす.む,財布を盗む。,Steal a wallet.
+背,N3,30,"Stature, Height, Back",ハイ,せ、せい、そむ.く、そむ.ける,背,せ,背が高い。,He is tall.
+貧,N3,30,"Poverty, Poor",ヒン、ビン,まず.しい,貧しい,まず.しい,貧しい暮らしをする。,Live a poor life.
+越,N3,30,"Surpass, Cross Over, Move To",エツ、オツ,こ.す、-こ.す、-ご.し、こ.える、-ご.え,越える,こ.える,山を越える。,Cross over the mountain.
+遊,N3,30,play,ユウ、ユ,あそ.ぶ、あそ.ばす,遊ぶ,あそ.ぶ,公園で遊ぶ。,Play at the park.
+適,N3,30,"Suitable, Occasional, Rare",テキ,かな.う,適切,てきせつ,適切な答えを選ぶ。,Choose the appropriate answer.
+似,N3,31,"Becoming, Resemble, Counterfeit",ジ,に.る、ひ.る,似る,に.る,姉に似る。,Resemble one's older sister.
+富,N3,31,"Wealth, Enrich, Abundant",フ、フウ,と.む、とみ,富,ふ,遠くから富士山を見る。,See Mt. Fuji from far away.
+幾,N3,31,"How Many, How Much, How Far",キ,いく-、いく.つ、いく.ら,幾つ,いく.つ,りんごが幾つかある。,There are a few apples.
+探,N3,31,"Grope, Search, Look For",タン,さぐ.る、さが.す,探す,さが.す,かぎを探す。,Look for the key.
+散,N3,31,"scatter, disperse, spend, squander",サン,ち.る、ち.らす、-ち.らす、ち.らかす、ち.らかる、ち.らばる、ばら、ばら.ける,散歩,さんぽ,犬と散歩する。,I take a walk with my dog.
+除,N3,31,"Exclude, Division (x/3), Remove",ジョ、ジ,のぞ.く、-よ.け,除く,のぞ.く,名前を除く。,Exclude the name.
+欲,N3,32,"Longing, Covetousness, Greed",ヨク,ほっ.する、ほ.しい,欲しい,ほ.しい,新しいくつが欲しい。,I want new shoes.
+祖,N3,32,"Ancestor, Pioneer, Founder",ソ,,祖父,そふ,祖父と話す。,Talk with my grandfather.
+賛,N3,32,"Approve, Praise, Title Or Inscription On Picture",サン,たす.ける、たた.える,賛成,さんせい,その意見に賛成する。,Agree with that opinion.
+込,N3,32,"Crowded, Mixture, In Bulk",,-こ.む、こ.む、こ.み、-こ.み、こ.める,込む,こ.む,電車が込む。,The train gets crowded.
+迎,N3,32,"Welcome, Meet, Greet",ゲイ,むか.える,歓迎,かんげい,新入生を歓迎する。,Welcome the new students.
+雑,N3,32,Miscellaneous,ザツ、ゾウ,まじ.える、まじ.る,雑誌,ざっし,雑誌を読む。,Read a magazine.
+否,N3,33,"Negate, No, Noes",ヒ,いな、いや,否定,ひてい,その意見を否定する。,Deny that opinion.
+暮,N3,33,"Evening, Twilight, Season's End",ボ,く.れる、く.らす,暮らす,く.らす,田舎で暮らす。,Live in the countryside.
+窓,N3,33,"Window, Pane",ソウ、ス,まど、てんまど、けむだし,窓,まど,窓を開ける。,Open the window.
+閉,N3,33,"Closed, Shut",ヘイ,と.じる、と.ざす、し.める、し.まる、た.てる,閉める,し.める,ドアを閉める。,Close the door.
+刻,N3,34,"Engrave, Cut Fine, Chop",コク,きざ.む、きざ.み,時刻,じこく,電車の時刻を調べる。,Check the train schedule time.
+勤,N3,34,"Diligence, Become Employed, Serve",キン、ゴン,つと.める、-づと.め、つと.まる、いそ.しむ,勤める,つと.める,会社に勤める。,Work at a company.
+誤,N3,34,"Mistake, Err, Do Wrong",ゴ,あやま.る、-あやま.る,誤解,ごかい,誤解をなくす。,Clear up the misunderstanding.
+降,N3,34,"Descend, Precipitate, Fall",コウ、ゴ,お.りる、お.ろす、ふ.る、ふ.り、くだ.る、くだ.す,降る,ふ.る,雪が降る。,Snow falls.
+互,N3,35,"Mutually, Reciprocally, Together",ゴ,たが.い、かたみ.に,互い,たが.い,二人は互いに助け合う。,The two help each other.
+彼,N3,35,"He, That, The",ヒ,かれ、かの、か.の,彼,かれ,彼は毎日走る。,He runs every day.
+恥,N3,35,"Shame, Dishonor",チ,は.じる、はじ、は.じらう、は.ずかしい,恥ずかしい,は.ずかしい,人前で話すのは恥ずかしい。,It's embarrassing to speak in front of people.
+払,N3,35,"Pay, Clear Out, Prune",フツ、ヒツ、ホツ,はら.う、-はら.い、-ばら.い,払う,はら.う,レジでお金を払う。,I pay money at the register.
+破,N3,35,"Rend, Rip, Tear",ハ,やぶ.る、やぶ.れる、わ.れる,破る,やぶ.る,紙を破る。,Tear the paper.
+遅,N3,35,"Slow, Late, Back",チ,おく.れる、おく.らす、おそ.い,遅れる,おく.れる,電車が遅れる。,The train is late.
+舞,N3,36,"Dance, Flit, Circle",ブ,ま.う、-ま.う、まい,歌舞伎,かぶき,歌舞伎を見に行く。,I go to see kabuki.
+頼,N3,36,"Trust, Request",ライ,たの.む、たの.もしい、たよ.る,頼む,たの.む,友達に助けを頼む。,Ask a friend for help.
+戻,N3,37,"Re-, Return, Revert",レイ,もど.す、もど.る,戻る,もど.る,家に戻る。,I return home.
+抱,N3,37,"Embrace, Hug, Hold In Arms",ホウ,だ.く、いだ.く、かか.える,抱く,いだ.く,夢を抱く。,Hold onto a dream.
+緒,N3,38,"Thong, Beginning, Inception",ショ、チョ,お、いとぐち,由緒,ゆいしょ,この神社には古い由緒がある。,This shrine has an old history.
+逃,N3,38,"Escape, Flee, Shirk",トウ,に.げる、に.がす、のが.す、のが.れる,逃す,のが.す,チャンスを逃す。,Miss a chance.
+御,N3,39,"Honorable, Manipulate, Govern",ギョ、ゴ,おん-、お-、み-,制御,せいぎょ,機械の動きを制御する。,I control the movement of the machine.
+吹,N3,40,"Blow, Breathe, Puff",スイ,ふ.く,吹く,ふ.く,強い風が吹く。,A strong wind blows.
+到,N3,42,"Arrival, Proceed, Reach",トウ,いた.る,到着,とうちゃく,電車が駅に到着する。,The train arrives at the station.
+髪,N3,44,Hair Of The Head,ハツ,かみ,髪,かみ,髪を短く切る。,Cut my hair short.
+疲,N3,45,"Exhausted, Tire, Weary",ヒ,つか.れる、-づか.れ、つか.らす,疲弊,ひへい,けいざいが疲弊する。,The economy is exhausted.
+歳,N3,46,"Year-end, Age, Occasion",サイ、セイ,とし、とせ、よわい,歳月,さいげつ,歳月が流れる。,The years pass by.
+偶,N3,50,"Accidentally, Even Number, Couple",グウ,たま,偶然,ぐうぜん,駅で偶然、友人に会った。,I happened to meet a friend at the station by chance.
+偉,N3,51,"Admirable, Greatness, Remarkable",イ,えら.い,偉い,えら.い,彼はとても偉い人だ。,He is a very great person.
+頂,N3,51,"Place On The Head, Receive, Top Of Head",チョウ,いただ.く、いただき,頂く,いただ.く,先生からプレゼントを頂く。,I receive a present from my teacher.
+丁,WK-only,2,"street, ward, town, counter for guns, tools, even number, 4th calendar sign",チョウ、テイ、チン、トウ、チ,ひのと,丁寧,ていねい,丁寧に話す。,Speak politely.
+丸,WK-only,2,"round, full, month, perfection, -ship, pills, make round",ガン,まる、まる.める、まる.い,丸,まる,丸をかく。,Draw a circle.
+了,WK-only,2,"Complete, Finish",リョウ,,了解,りょうかい,彼の指示に了解する。,I acknowledge his instructions.
+刀,WK-only,2,"sword, saber, knife",トウ,かたな、そり,刀,かたな,刀を作る。,Make a sword.
+又,WK-only,2,"Or Again, Furthermore, On The Other Hand",ユウ,また、また-、また.の-,又,また,彼は又、遅刻した。,He was late again.
+玉,WK-only,2,"jewel, ball",ギョク,たま、たま-、-だま,玉,たま,玉をなげる。,I throw the ball.
+分,WK-only,3,"part, minute of time, segment, share, degree, one's lot, duty, understand, know, rate, 1%, chances, shaku/100",ブン、フン、ブ,わ.ける、わ.け、わ.かれる、わ.かる、わ.かつ,自分,じぶん,自分でやってみる。,I'll try it myself.
+戸,WK-only,3,"door, counter for houses, door radical (no. 63)",コ,と,戸,と,戸をしめる。,Close the door.
+毛,WK-only,3,"fur, hair, feather, down",モウ,け,毛糸,けいと,毛糸であむ。,I knit with wool.
+矢,WK-only,3,"dart, arrow",シ,や,矢,や,矢がとぶ。,The arrow flies.
+央,WK-only,4,"center, middle",オウ,,中央,ちゅうおう,中央に立つ。,Stand in the center.
+宝,WK-only,4,"Treasure, Wealth, Valuables",ホウ,たから,宝,たから,宝を見つける。,Find a treasure.
+村,WK-only,4,"town, village",ソン,むら,村,むら,村にすむ。,I live in a village.
+氷,WK-only,4,"icicle, ice, hail, freeze, congeal",ヒョウ,こおり、ひ、こお.る,氷,こおり,氷がとける。,The ice melts.
+皿,WK-only,4,"dish, a helping, plate",ベイ,さら,皿,さら,皿をあらう。,Wash the plate.
+竹,WK-only,4,bamboo,チク,たけ,竹,たけ,竹をきる。,I cut the bamboo.
+糸,WK-only,4,thread,シ,いと,糸,いと,糸でぬう。,I sew with thread.
+虫,WK-only,4,"insect, bug, temper",チュウ、キ,むし,虫,むし,虫をつかまえる。,I catch the bug.
+貝,WK-only,4,shellfish,バイ,かい,貝,かい,うみで貝をひろった。,I picked up a shell at the beach.
+林,WK-only,5,forest,リン,はやし,林,はやし,林であそぶ。,I play in the woods.
+皮,WK-only,5,"pelt, skin, hide, leather, skin radical (no. 107)",ヒ,かわ,皮,かわ,みかんの皮をむく。,Peel the mandarin orange.
+羽,WK-only,5,"feathers, counter for birds, rabbits",ウ,は、わ、はね,羽,はね,鳥の羽を見る。,Look at the bird's wing.
+角,WK-only,5,"angle, corner, square, horn, antlers",カク,かど、つの,角,かど,角をまがる。,Turn the corner.
+谷,WK-only,5,valley,コク,たに、きわ.まる,谷,たに,谷を歩く。,Walk through the valley.
+里,WK-only,5,"ri, village, parent's home, league",リ,さと,里,さと,里山を歩く。,Walk through the country hillside.
+麦,WK-only,5,"barley, wheat",バク,むぎ,麦,むぎ,麦を作る。,Grow wheat.
+州,WK-only,6,"state, province",シュウ、ス,す,州,しゅう,アジア州を調べる。,Study the Asian continent.
+星,WK-only,6,"star, spot, dot, mark",セイ、ショウ,ほし、-ぼし,星,ほし,星がひかる。,The star shines.
+羊,WK-only,6,sheep,ヨウ,ひつじ,羊,ひつじ,羊が草を食べる。,The sheep eats grass.
+血,WK-only,6,blood,ケツ,ち,血,ち,指から血が出る。,Blood comes out of my finger.
+弱,WK-only,7,"weak, frail",ジャク,よわ.い、よわ.る、よわ.まる、よわ.める,弱い,よわ.い,弱い風がふく。,A weak wind blows.
+札,WK-only,7,"tag, paper money, counter for bonds, placard, bid",サツ,ふだ,札,ふだ,かばんに名前の札をつける。,Attach a name tag to the bag.
+氏,WK-only,7,"family name, surname, clan",シ,うじ、-うじ,氏,し,山田氏が前に出て話す。,Mr. Yamada comes forward and speaks.
+辺,WK-only,7,"environs, boundary, border, vicinity",ヘン,あた.り、ほと.り、-べ,周辺,しゅうへん,毎日、家の周辺を散歩する。,Take a walk around the neighborhood every day.
+黄,WK-only,7,yellow,コウ、オウ,き、こ-,黄色,きいろ,黄色いバナナを食べる。,Eat a yellow banana.
+森,WK-only,8,"forest, woods",シン,もり,森,もり,森で虫をさがす。,I look for bugs in the forest.
+池,WK-only,8,"pond, pool, reservoir",チ,いけ,池,いけ,池に魚がいる。,There are fish in the pond.
+身,WK-only,8,"somebody, person, one's station in life",シン,み,身,み,身を守る。,Protect oneself.
+雲,WK-only,8,cloud,ウン,くも、-ぐも,雲,くも,雲が空にうかぶ。,Clouds float in the sky.
+仮,WK-only,9,"Sham, Temporary, Interim",カ、ケ,かり、かり-,仮,かり,仮の名前をつける。,Give a temporary name.
+保,WK-only,9,"Protect, Guarantee, Keep",ホ、ホウ,たも.つ,保健,ほけん,保健しつへいく。,I go to the nurse's office.
+県,WK-only,9,prefecture,ケン,か.ける,県,けん,この県は大きい。,This prefecture is big.
+算,WK-only,10,"calculate, divining, number, abacus, probability",サン,そろ,算数,さんすう,算数がとくいだ。,I'm good at math.
+線,WK-only,10,"line, track",セン,すじ,線,せん,線を引く。,Draw a line.
+軽,WK-only,10,"light, unimportant",ケイ、キョウ、キン,かる.い、かろ.やか、かろ.んじる,軽い,かる.い,かばんが軽い。,The bag is light.
+農,WK-only,10,"agriculture, farmers",ノウ,,農家,のうか,農家で働く。,Work at a farmhouse.
+鉄,WK-only,10,iron,テツ,くろがね,地下鉄,ちかてつ,地下鉄に乗る。,Ride the subway.
+令,WK-only,11,"orders, ancient laws, command, decree",レイ,,命令,めいれい,先生の命令に従う。,Follow the teacher's order.
+仲,WK-only,11,"go-between, relationship",チュウ,なか,仲間,なかま,クラスの仲間と遊ぶ。,Play with my classmates.
+低,WK-only,11,"short, humble",テイ,ひく.い、ひく.める、ひく.まる,低い,ひく.い,この山は低い。,This mountain is low.
+功,WK-only,11,"achievement, merits, success, honor, credit",コウ、ク,いさお,成功,せいこう,実験は成功する。,The experiment succeeds.
+岸,WK-only,11,beach,ガン,きし,岸,きし,岸を歩く。,Walk along the shore.
+拾,WK-only,11,"pick up, gather, find, go on foot, ten",シュウ、ジュウ,ひろ.う,拾う,ひろ.う,ごみを拾う。,Pick up trash.
+波,WK-only,11,"waves, billows, Poland",ハ,なみ,波,なみ,波が高い。,The waves are high.
+秒,WK-only,11,second (1/60 minute),ビョウ,,秒,びょう,十秒待つ。,Wait ten seconds.
+競,WK-only,11,"emulate, compete with, bid, sell at auction, bout, contest, race",キョウ、ケイ,きそ.う、せ.る、くら.べる,競争,きょうそう,運動会で競争をする。,Have a race at the sports day.
+級,WK-only,11,"class, rank, grade",キュウ,,学級,がっきゅう,学級会をひらく。,Hold a class meeting.
+倍,WK-only,12,"double, twice, times, fold",バイ,,倍,ばい,二倍になる。,It doubles.
+僕,WK-only,12,"Me, I (male), Servant",ボク,しもべ,僕,ぼく,僕は毎朝走る。,I run every morning.
+島,WK-only,12,island,トウ,しま,島,しま,島に行く。,Go to the island.
+暑,WK-only,12,hot,ショ,あつ.い,暑い,あつ.い,夏は暑い。,Summer is hot.
+根,WK-only,12,"root, radical, head (pimple)",コン,ね、-ね,根,ね,木の根を見る。,Look at the tree's root.
+植,WK-only,12,plant,ショク,う.える、う.わる,植える,う.える,花を植える。,Plant flowers.
+泉,WK-only,12,"Spring, Fountain",セン,いずみ,泉,いずみ,山から泉がわく。,A spring gushes from the mountain.
+温,WK-only,12,warm,オン,あたた.か、あたた.かい、あたた.まる、あたた.める、ぬく,体温,たいおん,体温をはかる。,Measure body temperature.
+湯,WK-only,12,"hot water, bath, hot spring",トウ,ゆ,湯,ゆ,湯をわかす。,Boil water.
+短,WK-only,12,"short, fault, defect",タン,みじか.い,短い,みじか.い,話が短い。,The story is short.
+祭,WK-only,12,"ritual, offer prayers, celebrate, deify, enshrine, worship",サイ,まつ.る、まつ.り、まつり,祭り,まつ.り,夏祭りに行く。,Go to the summer festival.
+章,WK-only,12,"badge, chapter, composition, poem, design",ショウ,,文章,ぶんしょう,文章を書く。,Write a piece of writing.
+童,WK-only,12,"juvenile, child",ドウ,わらべ,童話,どうわ,童話を読む。,Read a children's story.
+第,WK-only,12,"No., residence",ダイ、テイ,,第一,だいいち,第一に手をあげる。,Raise your hand first.
+階,WK-only,12,"storey, stair, counter for storeys of a building",カイ,きざはし,階段,かいだん,階段を上がる。,Go up the stairs.
+像,WK-only,13,"Statue, Picture, Image",ゾウ,,想像,そうぞう,しょうらいを想像する。,I imagine the future.
+億,WK-only,13,"hundred million, 10**8",オク,,億,おく,一億円は大きな数字だ。,One hundred million yen is a big number.
+器,WK-only,13,"utensil, vessel, receptacle, implement, instrument, ability, container, tool, set",キ,うつわ,楽器,がっき,音楽の時間に楽器を演奏する。,Play a musical instrument during music class.
+士,WK-only,13,"gentleman, samurai, samurai radical (no. 33)",シ,さむらい,博士,はかせ,博士になる。,I become a doctor.
+整,WK-only,13,"organize, arranging, tune, tone, meter, key (music)",セイ,ととの.える、ととの.う,整える,ととの.える,机の上を整える。,Tidy up the desk.
+標,WK-only,13,"signpost, seal, mark, stamp, imprint, symbol, emblem, trademark, evidence, souvenir, target",ヒョウ,しるべ、しるし,目標,もくひょう,夏休みの目標を立てる。,Set a goal for summer vacation.
+橋,WK-only,13,bridge,キョウ,はし,橋,はし,橋をわたる。,Cross the bridge.
+緑,WK-only,13,green,リョク、ロク,みどり,緑,みどり,緑の葉を見る。,Look at the green leaves.
+練,WK-only,13,"practice, gloss, train, drill, polish, refine",レン,ね.る、ね.り,練習,れんしゅう,毎日練習する。,Practice every day.
+詩,WK-only,13,"poem, poetry",シ,うた,詩,し,詩を書く。,Write a poem.
+課,WK-only,13,"chapter, lesson, section, department, division, counter for chapters (of a book)",カ,,放課後,ほうかご,放課後にあそぶ。,I play after school.
+謝,WK-only,13,"Apologize, Thank, Refuse",シャ,あやま.る,謝る,あやま.る,友達に謝る。,Apologize to a friend.
+賞,WK-only,13,"prize, reward, praise",ショウ,ほ.める,賞,しょう,一位の賞をもらう。,Receive the first-place prize.
+輪,WK-only,13,"wheel, ring, circle, link, loop, counter for wheels and flowers",リン,わ,輪,わ,みんなで輪になって立つ。,Everyone stands in a circle.
+鏡,WK-only,13,"mirror, speculum, barrel-head, round rice-cake offering",キョウ、ケイ,かがみ,鏡,かがみ,出かける前に鏡を見る。,Look in the mirror before going out.
+養,WK-only,13,"foster, bring up, rear, develop, nurture",ヨウ、リョウ,やしな.う,滋養,じよう,滋養のある食べ物を食べる。,Eat nourishing food.
+卒,WK-only,14,"graduate, soldier, private, die",ソツ、シュツ,そっ.する、お.える、お.わる、ついに、にわか,卒業式,そつぎょうしき,卒業式にでる。,I attend the graduation ceremony.
+協,WK-only,14,"co-, cooperation",キョウ,,協力,きょうりょく,クラスのみんなで協力する。,Everyone in the class cooperates.
+周,WK-only,14,"circumference, circuit, lap",シュウ,まわ.り,周り,まわ.り,毎朝、家の周りを歩く。,Walk around the house every morning.
+囲,WK-only,14,"surround, besiege, store, paling, enclosure, encircle, preserve, keep",イ,かこ.む、かこ.う、かこ.い,囲む,かこ.む,公園を木が囲む。,Trees surround the park.
+固,WK-only,14,"harden, set, clot, curdle",コ,かた.める、かた.まる、かた.まり、かた.い,固い,かた.い,この石はとても固い。,This stone is very hard.
+基,WK-only,14,"Fundamentals, Radical (chem), Counter For Machines",キ,もと、もとい,基,もと,この本を基にする。,Use this book as a basis.
+妥,WK-only,14,"Gentle, Peace, Depravity",ダ,,妥協,だきょう,両者が妥協する。,Both parties compromise.
+季,WK-only,14,seasons,キ,,季節,きせつ,日本には四つの季節がある。,Japan has four seasons.
+希,WK-only,14,"hope, beg, request, pray, beseech, Greece, dilute (acid), rare, few, phenomenal",キ、ケ,まれ,希望,きぼう,将来に希望を持つ。,Have hope for the future.
+技,WK-only,14,"Skill, Art, Craft",ギ,わざ,技,わざ,見事な技を見せる。,Show an impressive skill.
+材,WK-only,14,"lumber, log, timber, wood, talent",ザイ,,取材,しゅざい,取材にいく。,I go to gather news.
+松,WK-only,14,pine tree,ショウ,まつ,松,まつ,神社の前に松の木がある。,There is a pine tree in front of the shrine.
+的,WK-only,14,"bull's eye, mark, target, object, adjective ending",テキ,まと,目的,もくてき,旅行の目的を考える。,Think about the purpose of the trip.
+芸,WK-only,14,"technique, art, craft, performance, acting, trick, stunt",ゲイ、ウン,う.える、のり、わざ,芸術,げいじゅつ,姉は芸術が好きだ。,My older sister likes art.
+雰,WK-only,14,"Atmosphere, Fog",フン,,雰囲気,ふんいき,教室の雰囲気が明るい。,The classroom's atmosphere is bright.
+頑,WK-only,14,"Stubborn, Foolish, Firmly",ガン,かたく,頑固,がんこ,祖父は頑固な性格だ。,My grandfather has a stubborn personality.
+骨,WK-only,14,"Skeleton, Bone, Remains",コツ,ほね,骨,ほね,骨がおれる。,A bone breaks.
+丈,WK-only,15,"Length, Ten Shaku, Measure",ジョウ,たけ、だけ,丈,たけ,着物の丈を直す。,I alter the length of the kimono.
+仏,WK-only,15,"Buddha, The Dead, France",ブツ、フツ,ほとけ,大仏,だいぶつ,大仏を見に行く。,Go see the Great Buddha.
+勇,WK-only,15,"courage, cheer up, be in high spirits, bravery, heroism",ユウ,いさ.む,勇気,ゆうき,こわくても勇気を出す。,Muster up courage even when scared.
+区,WK-only,15,"section, area, zone",ク、オウ、コウ,,区,く,この区に住む。,Live in this ward.
+司,WK-only,15,"director, official, govt office, rule, administer",シ,つかさど.る,司会,しかい,兄が発表会で司会をする。,My older brother serves as the emcee at the presentation.
+坂,WK-only,15,"slope, incline, hill",ハン,さか,坂,さか,坂を上る。,Go up the slope.
+寺,WK-only,15,Buddhist temple,ジ,てら,寺,てら,お寺に行く。,Go to the temple.
+岩,WK-only,15,"boulder, rock, cliff",ガン,いわ,岩,いわ,大きな岩がある。,There is a big rock.
+毒,WK-only,15,"poison, virus, venom, germ, harm, injury, spite",ドク,,毒,どく,このきのこには毒がある。,This mushroom is poisonous.
+泣,WK-only,15,"cry, weep, moan",キュウ,な.く,泣く,な.く,妹が大きな声で泣く。,My little sister cries loudly.
+浅,WK-only,15,"shallow, superficial, frivolous, wretched, shameful",セン,あさ.い,浅い,あさ.い,この川は浅い。,This river is shallow.
+築,WK-only,15,"Fabricate, Build, Construct",チク,きず.く,築く,きず.く,城を築く。,Build a castle.
+紀,WK-only,15,"chronicle, account, narrative, history, annals, geologic period",キ,,世紀,せいき,二十一世紀に生きる。,Live in the 21st century.
+軍,WK-only,15,"army, force, troops, war, battle",グン,いくさ,軍,ぐん,むかし、軍が村を通った。,"Long ago, an army passed through the village."
+典,WK-only,16,"code, ceremony, law, rule",テン、デン,,辞典,じてん,辞典で漢字を調べる。,Look up the kanji in a dictionary.
+冒,WK-only,16,"Risk, Face, Defy",ボウ,おか.す,冒して,おか.して,危険を冒して進む。,I proceed at the risk of danger.
+冗,WK-only,16,"Superfluous, Uselessness",ジョウ,,冗談,じょうだん,冗談を言って笑わせる。,He tells a joke and makes everyone laugh.
+専,WK-only,16,"Specialty, Exclusive, Mainly",セン,もっぱ.ら,専門,せんもん,医学を専門にする。,Specialize in medicine.
+府,WK-only,16,"borough, urban prefecture, govt office, representative body, storehouse",フ,,府,ふ,大阪府に旅行する。,Travel to Osaka Prefecture.
+弁,WK-only,16,"Valve, Petal, Braid",ベン、ヘン,かんむり、わきま.える、わ.ける、はなびら、あらそ.う,弁当,べんとう,弁当を持って行く。,Bring a boxed lunch.
+浴,WK-only,16,"bathe, be favored with, bask in",ヨク,あ.びる、あ.びせる,浴びる,あ.びる,お風呂でシャワーを浴びる。,Take a shower in the bath.
+荷,WK-only,16,"baggage, shoulder-pole load, bear (a burden), shoulder (a gun), load, cargo, freight",カ,に,荷物,にもつ,荷物を持つ。,Carry the luggage.
+証,WK-only,16,"Evidence, Proof, Certificate",ショウ,あかし,証明,しょうめい,実験で証明する。,Prove it through an experiment.
+門,WK-only,16,gates,モン,かど、と,門,もん,学校の門を通る。,Pass through the school gate.
+阪,WK-only,16,"Heights, Slope",ハン,さか,阪神,はんしん,阪神は大阪と神戸を指す。,Hanshin refers to Osaka and Kobe.
+兵,WK-only,17,"soldier, private, troops, army, warfare, strategy, tactics",ヘイ、ヒョウ,つわもの,兵隊,へいたい,むかしの兵隊の話を聞く。,Listen to a story about soldiers of the past.
+劇,WK-only,17,"Drama, Play",ゲキ,,喜劇,きげき,喜劇を見る。,I watch a comedy.
+塩,WK-only,17,salt,エン,しお,塩,しお,スープに塩を入れる。,Add salt to the soup.
+干,WK-only,17,"Dry, Parch, Ebb",カン,ほ.す、ほ.し-、-ぼ.し、ひ.る,干す,ほ.す,せんたくものを干す。,Hang the laundry out to dry.
+幻,WK-only,17,"Phantasm, Vision, Dream",ゲン,まぼろし,幻,まぼろし,幻を見たような気がする。,I feel as if I saw an illusion.
+底,WK-only,17,"bottom, sole, depth, bottom price, base, kind, sort",テイ,そこ,底,そこ,池の底をのぞく。,Peek at the bottom of the pond.
+恋,WK-only,17,"Romance, In Love, Yearn For",レン,こ.う、こい、こい.しい,恋しい,こい.しい,故郷が恋しい。,I long for my hometown.
+是,WK-only,17,"Just So, This, Right",ゼ、シ,これ、この、ここ,是非,ぜひ,是非来てください。,Please come by all means.
+栄,WK-only,17,"flourish, prosperity, honor, glory, splendor",エイ、ヨウ,さか.える、は.え、-ば.え、は.える、え,栄える,さか.える,町が栄える。,The town prospers.
+梅,WK-only,17,plum,バイ,うめ,梅,うめ,庭で梅の花がさく。,Plum blossoms bloom in the garden.
+渉,WK-only,17,"Ford, Go Cross, Transit",ショウ,わた.る,交渉,こうしょう,価格を交渉する。,Negotiate the price.
+無,WK-only,17,"nothingness, none, ain't, nothing, nil, not",ム、ブ,な.い,無理,むり,一人でやるのは無理だ。,It's impossible to do it alone.
+細,WK-only,17,"dainty, get thin, taper, slender, narrow",サイ,ほそ.い、ほそ.る、こま.か、こま.かい,細い,ほそ.い,細い道を歩く。,Walk a narrow road.
+結,WK-only,17,"tie, bind, contract, join, organize, do up hair, fasten",ケツ、ケチ,むす.ぶ、ゆ.う、ゆ.わえる,結ぶ,むす.ぶ,リボンでひもを結ぶ。,Tie the string with a ribbon.
+署,WK-only,17,"Signature, Govt Office, Police Station",ショ,,消防署,しょうぼうしょ,消防署に電話する。,Call the fire station.
+虚,WK-only,17,"Void, Emptiness, Unpreparedness",キョ、コ,むな.しい、うつ.ろ,虚仮,こけ,そんな言い方は人を虚仮にしている。,Speaking that way makes a fool of the person.
+詳,WK-only,17,"Detailed, Full, Minute",ショウ,くわ.しい、つまび.らか,詳しい,くわ.しい,彼は歴史に詳しい。,He is knowledgeable about history.
+鼻,WK-only,17,"nose, snout",ビ,はな,鼻,はな,鼻をかむ。,Blow your nose.
+僧,WK-only,18,"Buddhist Priest, Monk",ソウ,,僧侶,そうりょ,僧侶がお経を読む。,The monk reads the sutra.
+句,WK-only,18,"Phrase, Clause, Sentence",ク,,俳句,はいく,俳句を作る。,Compose a haiku.
+可,WK-only,18,"Can, Passable, Mustn't",カ、コク,-べ.き、-べ.し,可能,かのう,それは可能だ。,That is possible.
+喫,WK-only,18,"Consume, Eat, Drink",キツ,の.む,喫茶店,きっさてん,喫茶店でお茶を飲む。,I drink tea at the coffee shop.
+弓,WK-only,18,"bow, bow (archery, violin)",キュウ,ゆみ,弓,ゆみ,弓で矢をいる。,Shoot an arrow with a bow.
+枚,WK-only,18,"Sheet Of..., Counter For Flat Thin Objects Or Sheets",マイ、バイ,,枚,まい,紙を五枚使う。,Use five sheets of paper.
+汽,WK-only,18,"vapor, steam",キ,,汽車,きしゃ,汽車にのる。,Ride the steam train.
+焼,WK-only,18,"bake, burning",ショウ,や.く、や.き、や.き-、-や.き、や.ける,焼く,や.く,夕飯に魚を焼く。,Grill fish for dinner.
+祈,WK-only,18,"Pray, Wish",キ,いの.る,祈る,いの.る,平和を祈る。,Pray for peace.
+禁,WK-only,18,"Prohibition, Ban, Forbid",キン,,禁止,きんし,ここは立入禁止だ。,This area is off-limits.
+禅,WK-only,18,"Zen, Silent Meditation",ゼン、セン,しずか、ゆず.る,禅,ぜん,禅の教えを学ぶ。,Study the teachings of Zen.
+胸,WK-only,18,"Bosom, Breast, Chest",キョウ,むね、むな-,胸,むね,胸に手を当てる。,Put your hand on your chest.
+脳,WK-only,18,"Brain, Memory",ノウ、ドウ,のうずる,脳,のう,脳を使う。,Use your brain.
+訓,WK-only,18,"instruction, Japanese character reading, explanation, read",クン、キン,おし.える、よ.む、くん.ずる,訓練,くんれん,きびしい訓練をうける。,I undergo hard training.
+乱,WK-only,19,"Riot, War, Disorder",ラン、ロン,みだ.れる、みだ.る、みだ.す、みだ、おさ.める、わた.る,混乱,こんらん,町が混乱する。,The town falls into confusion.
+冊,WK-only,19,"Tome, Counter For Books, Volume",サツ、サク,ふみ,冊,さつ,本を三冊買う。,Buy three books.
+史,WK-only,19,"history, chronicle",シ,,世界史,せかいし,世界史を学ぶ。,Study world history.
+善,WK-only,19,"Virtuous, Good, Goodness",ゼン,よ.い、い.い、よ.く、よし.とする,善悪,ぜんあく,善悪を見分ける。,Distinguish between good and evil.
+団,WK-only,19,"Group, Association",ダン、トン,かたまり、まる.い,団体,だんたい,団体で旅行する。,Travel as a group.
+宇,WK-only,19,"Eaves, Roof, House",ウ,,宇宙,うちゅう,宇宙にロケットを飛ばす。,Launch a rocket into space.
+宙,WK-only,19,"Mid-air, Air, Space",チュウ,,宇宙,うちゅう,宇宙にロケットを飛ばす。,Launch a rocket into space.
+履,WK-only,19,"Perform, Complete, Footgear",リ,は.く,履く,は.く,靴を履く。,I put on shoes.
+布,WK-only,19,"Linen, Cloth, Spread",フ,ぬの,毛布,もうふ,毛布をかける。,I put on a blanket.
+改,WK-only,19,"reformation, change, modify, mend, renew, examine, inspect, search",カイ,あらた.める、あらた.まる,改める,あらた.める,先生が計画を改める。,The teacher revises the plan.
+昆,WK-only,19,"Descendants, Elder Brother, Insect",コン,,昆虫,こんちゅう,昆虫を観察する。,Observe insects.
+暴,WK-only,19,"Outburst, Rave, Fret",ボウ、バク,あば.く、あば.れる,暴れる,あば.れる,犬が暴れる。,The dog runs wild.
+歴,WK-only,19,"curriculum, continuation, passage of time",レキ、レッキ,,歴史,れきし,日本の歴史はおもしろい。,Japanese history is interesting.
+比,WK-only,19,"Compare, Race, Ratio",ヒ,くら.べる,比べる,くら.べる,大きさを比べる。,Compare the sizes.
+混,WK-only,19,"Mix, Blend, Confuse",コン,ま.じる、-ま.じり、ま.ざる、ま.ぜる、こ.む,混ざる,ま.ざる,色が混ざる。,Colors mix together.
+減,WK-only,19,"Dwindle, Decrease, Reduce",ゲン,へ.る、へ.らす,減る,へ.る,人口が減る。,The population decreases.
+笛,WK-only,19,"flute, clarinet, pipe, whistle, bagpipe, piccolo",テキ,ふえ,笛,ふえ,笛を吹く。,Blow the flute.
+節,WK-only,19,"node, season, period, occasion, verse, clause, stanza, honor, joint, knuckle, knob, knot, tune, melody",セツ、セチ,ふし、-ぶし、のっと,季節,きせつ,日本には四つの季節がある。,Japan has four seasons.
+絡,WK-only,19,"Entwine, Coil Around, Get Caught In",ラク,から.む、から.まる,絡む,から.む,ひもが絡む。,The string gets tangled.
+舌,WK-only,19,"Tongue, Reed, Clapper",ゼツ,した,舌,した,舌がやける。,My tongue gets burned.
+詞,WK-only,19,"Part Of Speech, Words, Poetry",シ,ことば,歌詞,かし,歌詞を覚える。,Memorize the lyrics.
+閥,WK-only,19,"Clique, Lineage, Pedigree",バツ,,学閥,がくばつ,学閥にとらわれない。,Not be bound by academic cliques.
+順,WK-only,19,"obey, order, turn, right, docility, occasion",ジュン,,順番,じゅんばん,自分の順番を待つ。,Wait for your own turn.
+個,WK-only,20,"Individual, Counter For Articles",コ、カ,,個,こ,りんごを一個食べる。,Eat one apple.
+厚,WK-only,20,"Thick, Heavy, Rich",コウ,あつ.い、あか,厚い,あつ.い,厚い本を読む。,Read a thick book.
+圧,WK-only,20,"Pressure, Push, Overwhelm",アツ、エン、オウ,お.す、へ.す、おさ.える、お.さえる,圧力,あつりょく,圧力に力をかける。,Apply pressure to it.
+妨,WK-only,20,"Disturb, Prevent, Hamper",ボウ,さまた.げる,妨げる,さまた.げる,騒音が勉強を妨げる。,The noise hinders my studying.
+嫌,WK-only,20,"Dislike, Detest, Hate",ケン、ゲン,きら.う、きら.い、いや,嫌う,きら.う,彼は虫を嫌う。,He dislikes insects.
+尻,WK-only,20,"Buttocks, Hips, Butt",コウ,しり,尻,しり,転んで尻を痛める。,I hurt my bottom falling down.
+尾,WK-only,20,"Tail, End, Counter For Fish",ビ,お,尾,お,犬が尾を振る。,The dog wags its tail.
+械,WK-only,20,"contraption, fetter, machine, instrument",カイ,かせ,機械,きかい,工場に機械がある。,There is a machine in the factory.
+災,WK-only,20,"Disaster, Calamity, Woe",サイ,わざわ.い,災害,さいがい,自然災害に気をつける。,Be careful of natural disasters.
+率,WK-only,20,"Ratio, Rate, Proportion",ソツ、リツ、シュツ,ひき.いる,確率,かくりつ,サイコロの確率を考える。,Think about the probability of the dice.
+穴,WK-only,20,"Hole, Aperture, Slit",ケツ,あな,穴,あな,地面に穴をあける。,Dig a hole in the ground.
+臭,WK-only,20,"Stinking, Ill-smelling, Suspicious Looking",シュウ,くさ.い、-くさ.い、にお.う、にお.い,臭い,くさ.い,ごみ箱が臭い。,The trash can smells bad.
+被,WK-only,20,"Incur, Cover, Veil",ヒ,こうむ.る、おお.う、かぶ.る、かぶ.せる,被る,こうむ.る,台風で被害を被る。,Suffer damage from the typhoon.
+裕,WK-only,20,"Abundant, Rich, Fertile",ユウ,,裕福,ゆうふく,彼の家は裕福だ。,His family is wealthy.
+防,WK-only,20,"Ward Off, Defend, Protect",ボウ,ふせ.ぐ,消防士,しょうぼうし,消防士になりたい。,I want to become a firefighter.
+震,WK-only,20,"Quake, Shake, Tremble",シン,ふる.う、ふる.える,震える,ふる.える,寒さで震える。,Tremble from the cold.
