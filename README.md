@@ -20,6 +20,7 @@ A single-page Japanese vocabulary and sentence flashcard app with spaced repetit
 
 - Add words or sentences manually. Vocabulary capture supports dictionary auto-fill and example lookup powered by Jotoba. The `+` button adapts to the active deck; the capture form lets you pick which vocabulary or sentence deck receives the item, defaulting to the active one.
 - View kanji readings, definitions, radicals, and stroke counts from the card prompt. The interface uses KanjiAPI and KanjiVG for these details.
+- Use the standalone Kanji Refresh tool from the home launcher to review the N5–N3 and WaniKani kanji set in both directions. Its due/all sessions and SRS progress stay in browser storage, with JSON export/import for manual cross-device sync; it never writes to flashcard decks or Supabase.
 - Play Japanese pronunciation with the browser's speech synthesis from the front of the card or the revealed answer (or press `V`). Sentence cards speak the full Japanese sentence.
 - Switch between dark and light themes; the interface is responsive and includes accessible labels and tooltips.
 - Add a word from a URL with `kanji`, `reading`, `meaning`, `type`, and `example` parameters. Missing reading, meaning, or type are looked up when possible; an example sentence is also searched for when one is not provided. URL quick-add always targets the vocabulary deck.

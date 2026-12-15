@@ -498,6 +498,77 @@
         }
         @keyframes toast-in { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
         @keyframes toast-out { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(-20px); } }
+        .kanji-refresh-overlay {
+            position: fixed; inset: 0; z-index: 1750; display: none; align-items: flex-start; justify-content: center;
+            overflow-y: auto; padding: 28px 18px; background: var(--dark-kombu); color: var(--text);
+        }
+        .kanji-refresh-overlay.active { display: flex; }
+        .kanji-refresh-shell { width: min(940px, 100%); margin: auto; }
+        .kanji-refresh-overlay [hidden] { display: none !important; }
+        .kr-header, .kr-session-header, .kr-summary-header {
+            display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px;
+        }
+        .kr-header h1, .kr-summary-header h2 { margin: 0; }
+        .kr-panel {
+            padding: clamp(18px, 4vw, 30px); border: 1px solid var(--card-border); border-radius: 12px;
+            background: var(--card-bg); box-shadow: var(--panel-shadow);
+        }
+        .kr-intro { margin: 0 0 22px; color: var(--muted); line-height: 1.6; }
+        .kr-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 16px; }
+        .kr-field { display: flex; flex-direction: column; gap: 7px; color: var(--muted); font: 700 0.62rem 'JetBrains Mono', 'Fira Code', monospace; letter-spacing: 0.7px; text-transform: uppercase; }
+        .kr-field select {
+            width: 100%; padding: 11px 12px; border: 1px solid var(--border-soft); border-radius: 8px;
+            background: var(--dark-kombu); color: var(--text); font: 600 0.78rem 'JetBrains Mono', 'Fira Code', monospace;
+        }
+        .kr-check-row { display: flex; align-items: center; gap: 9px; margin: 6px 0 18px; color: var(--text); font-size: 0.78rem; }
+        .kr-check-row input { accent-color: var(--dashi-gold); }
+        .kr-progress-transfer { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+        .kr-transfer-status { min-height: 1.2em; margin: 9px 0 0; color: var(--muted); font-size: 0.68rem; }
+        .kr-status { min-height: 1.2em; margin: 0 0 14px; color: var(--muted); font-size: 0.75rem; }
+        .kr-session-header { margin-bottom: 10px; }
+        .kr-session-count { color: var(--muted); font: 700 0.68rem 'JetBrains Mono', 'Fira Code', monospace; letter-spacing: 0.7px; text-align: center; text-transform: uppercase; }
+        .kr-progress-track { height: 5px; margin-bottom: 14px; overflow: hidden; border: 1px solid var(--card-border); border-radius: 6px; background: var(--card-bg); }
+        .kr-progress-bar { width: 0; height: 100%; background: var(--accent); transition: width 0.25s ease; }
+        .kr-card { height: min(62svh, 470px); min-height: 300px; perspective: 1200px; cursor: pointer; }
+        .kr-card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+        .kr-card.is-flipped .kr-card-inner { transform: rotateY(180deg); }
+        .kr-card-face {
+            position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+            padding: clamp(20px, 5vw, 36px); overflow: hidden; border: 1px solid var(--card-border); border-radius: 12px;
+            backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--card-front-bg);
+            box-shadow: var(--panel-shadow); text-align: center;
+        }
+        .kr-card-front { color: var(--card-front-text); }
+        .kr-card-back { align-items: stretch; justify-content: flex-start; overflow-y: auto; transform: rotateY(180deg); background: var(--card-bg); text-align: left; }
+        .kr-direction { margin-bottom: 18px; color: var(--muted); font: 700 0.62rem 'JetBrains Mono', 'Fira Code', monospace; letter-spacing: 1px; text-transform: uppercase; }
+        .kr-prompt { max-width: 100%; color: var(--card-front-text); font: 800 clamp(2.6rem, 11vw, 5.4rem)/1.12 'Noto Sans JP', sans-serif; overflow-wrap: anywhere; }
+        .kr-prompt.is-meaning { color: var(--dashi-gold); font: 700 clamp(1.25rem, 4vw, 2rem)/1.35 'JetBrains Mono', 'Fira Code', monospace; }
+        .kr-flip-hint { margin-top: 24px; color: var(--muted); font: 600 0.62rem 'JetBrains Mono', 'Fira Code', monospace; letter-spacing: 0.5px; }
+        .kr-answer-kanji { margin: 8px 0; color: var(--dashi-gold); font: 800 clamp(2.4rem, 9vw, 4rem)/1.1 'Noto Sans JP', sans-serif; text-align: center; }
+        .kr-answer-meaning { margin: 0 0 16px; color: var(--text); font-size: 1rem; line-height: 1.5; text-align: center; }
+        .kr-readings { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 16px; }
+        .kr-reading-box { padding: 12px; border: 1px solid var(--border-soft); border-radius: 8px; background: var(--dark-kombu); }
+        .kr-reading-label, .kr-example-label { display: block; margin-bottom: 5px; color: var(--muted); font: 700 0.58rem 'JetBrains Mono', 'Fira Code', monospace; letter-spacing: 0.8px; text-transform: uppercase; }
+        .kr-reading-value { color: var(--text); font: 700 0.9rem/1.5 'Noto Sans JP', sans-serif; overflow-wrap: anywhere; }
+        .kr-example { padding-top: 14px; border-top: 1px solid var(--border-soft); }
+        .kr-example-word { margin: 0 0 10px; color: var(--dashi-gold); font: 700 1rem/1.45 'Noto Sans JP', sans-serif; }
+        .kr-example-word span { color: var(--muted); font-size: 0.78rem; }
+        .kr-example-sentence { margin: 0 0 5px; color: var(--text); font: 600 0.9rem/1.55 'Noto Sans JP', sans-serif; overflow-wrap: anywhere; }
+        .kr-example-translation { margin: 0; color: var(--muted); font-size: 0.75rem; line-height: 1.5; }
+        .kr-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 16px 0 0; }
+        .kr-tag { padding: 4px 7px; border: 1px solid var(--border-soft); border-radius: 20px; color: var(--muted); font: 700 0.55rem 'JetBrains Mono', 'Fira Code', monospace; }
+        .kr-actions { display: flex; gap: 10px; margin-top: 12px; }
+        .kr-actions button { min-height: 48px; margin: 0; }
+        #kr-grade-actions { display: flex; flex: 1; gap: 10px; }
+        #kr-grade-actions > button { width: auto; flex: 1; }
+        .kr-actions .kr-again { border-color: var(--error); color: var(--error); }
+        .kr-actions .kr-knew { border-color: var(--success); color: var(--success); }
+        .kr-shortcuts { margin: 12px 0 0; color: var(--muted); font: 600 0.58rem 'JetBrains Mono', 'Fira Code', monospace; text-align: center; }
+        .kr-summary-score { margin: 0 0 10px; color: var(--dashi-gold); font: 800 1rem 'JetBrains Mono', 'Fira Code', monospace; }
+        #kr-summary .kr-actions { flex-direction: column; }
+        #kr-summary .kr-actions > button { width: 100%; }
+        .kr-missed-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 20px; }
+        .kr-missed-chip { padding: 7px 10px; border: 1px solid var(--border-soft); border-radius: 8px; background: var(--dark-kombu); color: var(--text); }
         @media (max-width: 480px) {
             body { align-items: flex-start; min-height: 100svh; padding: 64px 0 24px; }
             #app { width: calc(100% - 32px); }
@@ -523,6 +594,16 @@
             .reading { font-size: 1.9rem; }
             .meaning { font-size: 1.25rem; }
             #add-form-overlay { overflow-y: auto; }
+            .kanji-refresh-overlay { padding: 16px 12px; }
+            .kr-header, .kr-session-header, .kr-summary-header { align-items: flex-start; }
+            .kr-controls { grid-template-columns: 1fr; }
+            .kr-progress-transfer { flex-direction: column; }
+            .kr-progress-transfer .btn-deck { width: 100%; }
+            .kr-card { height: min(58svh, 430px); min-height: 270px; }
+            .kr-readings { grid-template-columns: 1fr; }
+            .kr-actions { flex-direction: column; }
+            #kr-grade-actions { flex-direction: column; }
+            #kr-grade-actions > button { width: 100%; }
         }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
@@ -617,6 +698,102 @@
             <h1 class="dash-title" style="text-align:center;margin-bottom:8px;font-size:1.6rem;">日本語のダシ</h1>
             <p class="dash-tagline" style="text-align:center;margin-bottom:24px;font-size:1rem;">Choose a tool</p>
             <div id="tool-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;"></div>
+        </div>
+    </div>
+
+    <div id="kanji-refresh-overlay" class="kanji-refresh-overlay" aria-hidden="true">
+        <div class="kanji-refresh-shell">
+            <header class="kr-header">
+                <div><h1 class="dash-title" style="font-size:1.05rem;">Kanji Refresh</h1><p class="dash-tagline">Standalone Review</p></div>
+                <button class="btn-deck" type="button" title="Return to tool selection" onclick="closeKanjiRefresh()">Tools</button>
+            </header>
+
+            <section id="kr-setup" class="kr-panel">
+                <p class="kr-intro">Review this set independently. Progress saves in this browser only; flashcard decks and Supabase stay untouched.</p>
+                <div class="kr-controls">
+                    <label class="kr-field" for="kr-filter">Review set
+                        <select id="kr-filter" disabled>
+                            <option value="all">All Kanji</option>
+                        </select>
+                    </label>
+                    <label class="kr-field" for="kr-mode">Session
+                        <select id="kr-mode">
+                            <option value="due">Due Kanji</option>
+                            <option value="all">All Kanji</option>
+                        </select>
+                    </label>
+                    <label class="kr-field" for="kr-directions">Directions
+                        <select id="kr-directions">
+                            <option value="both">Both directions</option>
+                            <option value="one">One direction per kanji</option>
+                        </select>
+                    </label>
+                </div>
+                <p class="kr-status" id="kr-status" aria-live="polite">Loading kanji review items…</p>
+                <button class="btn-main" type="button" id="kr-start-btn" onclick="startKanjiRefresh()" disabled>Start review</button>
+                <div class="kr-progress-transfer">
+                    <button class="btn-deck" type="button" id="kr-save-progress-btn" onclick="exportKanjiRefreshProgress()" disabled>Save Progress</button>
+                    <button class="btn-deck" type="button" id="kr-load-progress-btn" onclick="document.getElementById('kr-progress-file').click()" disabled>Load Progress</button>
+                    <input type="file" id="kr-progress-file" accept="application/json,.json" hidden onchange="importKanjiRefreshProgress(event)">
+                </div>
+                <p class="kr-transfer-status" id="kr-transfer-status" aria-live="polite">Export the JSON file, sync it with a cloud drive, then load it on your other device.</p>
+            </section>
+
+            <section id="kr-session" class="kr-panel" hidden>
+                <div class="kr-session-header">
+                    <button class="btn-deck" type="button" title="End this session and return to filters" onclick="resetKanjiRefresh()">End Review</button>
+                    <div class="kr-session-count" id="kr-session-count" aria-live="polite"></div>
+                    <button class="btn-deck" type="button" title="Download current standalone kanji progress" onclick="exportKanjiRefreshProgress()">Save Progress</button>
+                </div>
+                <div class="kr-progress-track" role="progressbar" aria-label="Kanji refresh progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="kr-progress-track"><div class="kr-progress-bar" id="kr-progress-bar"></div></div>
+                <div class="kr-card" id="kr-card" role="button" tabindex="0" aria-label="Reveal kanji answer" onclick="flipKanjiRefreshCard()">
+                    <div class="kr-card-inner">
+                        <div class="kr-card-face kr-card-front">
+                            <div class="kr-direction" id="kr-direction"></div>
+                            <div class="kr-prompt" id="kr-prompt"></div>
+                            <div class="kr-flip-hint">Tap card or press Space to reveal</div>
+                        </div>
+                        <div class="kr-card-face kr-card-back" id="kr-answer" aria-live="polite">
+                            <div class="kr-direction" id="kr-answer-direction">ANSWER</div>
+                            <div class="kr-answer-kanji" id="kr-answer-kanji"></div>
+                            <p class="kr-answer-meaning" id="kr-answer-meaning"></p>
+                            <div class="kr-readings">
+                                <div class="kr-reading-box"><span class="kr-reading-label">On’yomi</span><div class="kr-reading-value" id="kr-onyomi"></div></div>
+                                <div class="kr-reading-box"><span class="kr-reading-label">Kun’yomi</span><div class="kr-reading-value" id="kr-kunyomi"></div></div>
+                            </div>
+                            <div class="kr-example">
+                                <span class="kr-example-label">Example Word</span>
+                                <p class="kr-example-word" id="kr-example-word"></p>
+                                <span class="kr-example-label">Example Sentence</span>
+                                <p class="kr-example-sentence" id="kr-example-sentence"></p>
+                                <p class="kr-example-translation" id="kr-example-translation"></p>
+                                <button class="btn-deck" type="button" title="Speak the example sentence" onclick="speakKanjiRefreshExample(event)" style="margin-top:10px;">Speak Example (V)</button>
+                            </div>
+                            <div class="kr-tags" id="kr-tags"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="kr-actions">
+                    <button class="btn-secondary" type="button" id="kr-reveal-btn" onclick="flipKanjiRefreshCard()">Show Answer (Space)</button>
+                    <div id="kr-grade-actions" class="kr-actions" hidden style="flex:1;margin-top:0;">
+                        <button class="btn-secondary kr-again" type="button" onclick="gradeKanjiRefresh(false)">Again (2)</button>
+                        <button class="btn-secondary kr-knew" type="button" onclick="gradeKanjiRefresh(true)">Got It (1)</button>
+                    </div>
+                </div>
+                <p class="kr-shortcuts">Space · Reveal &nbsp; 1 · Got It &nbsp; 2 · Again &nbsp; V · Speak &nbsp; Esc · Exit</p>
+            </section>
+
+            <section id="kr-summary" class="kr-panel" hidden>
+                <div class="kr-summary-header"><h2 class="dash-title">Review Complete</h2></div>
+                <p class="kr-summary-score" id="kr-summary-score"></p>
+                <p class="kr-intro" id="kr-summary-detail"></p>
+                <div class="kr-missed-list" id="kr-missed-list"></div>
+                <div class="kr-actions">
+                    <button class="btn-main" type="button" id="kr-retry-btn" onclick="retryMissedKanji()" hidden>Retry missed prompts</button>
+                    <button class="btn-deck" type="button" title="Download current standalone kanji progress" onclick="exportKanjiRefreshProgress()">Save Progress</button>
+                    <button class="btn-secondary" type="button" onclick="resetKanjiRefresh()">Choose another set</button>
+                </div>
+            </section>
         </div>
     </div>
 
@@ -1083,6 +1260,7 @@
         if (!grid) return;
         const tools = [
             { name: 'Flashcards', action: "hideHome();", enabled: true },
+            { name: 'Kanji Refresh', action: "openKanjiRefresh();", enabled: true },
             { name: 'GameSlate', action: "hideHome(); openEmulingo();", enabled: true },
             { name: 'Database Viewer & Editor', action: '', enabled: false },
             { name: 'Conversation', action: '', enabled: false },
@@ -1094,6 +1272,413 @@
             </button>
         `).join('');
     }
+
+    let kanjiRefreshItems = null;
+    let kanjiRefreshLoadPromise = null;
+    let kanjiRefreshProgress = {};
+    let kanjiRefreshCharacterSet = new Set();
+    let kanjiRefreshQueue = [];
+    let kanjiRefreshCurrentTask = null;
+    let kanjiRefreshMissedTasks = [];
+    let kanjiRefreshAnswered = 0;
+    let kanjiRefreshKnown = 0;
+    let kanjiRefreshTotal = 0;
+    let kanjiRefreshRevealed = false;
+    const KANJI_REFRESH_PROGRESS_KEY = 'nihongo-no-dashi:kanji-refresh-srs:v1';
+
+    function loadKanjiRefreshProgress() {
+        try {
+            const saved = JSON.parse(localStorage.getItem(KANJI_REFRESH_PROGRESS_KEY) || '{}');
+            const allowedCharacters = new Set(kanjiRefreshItems.map(item => item.kanji));
+            kanjiRefreshProgress = {};
+            if (saved && typeof saved === 'object' && !Array.isArray(saved)) {
+                Object.entries(saved).forEach(([character, state]) => {
+                    const level = Number(state?.level);
+                    const nextReview = Number(state?.nextReview);
+                    const updatedAt = Number(state?.updatedAt);
+                    if (!allowedCharacters.has(character) || !Number.isInteger(level) || level < 0 || level > 9 || !Number.isFinite(nextReview) || nextReview < 0) return;
+                    kanjiRefreshProgress[character] = {
+                        level,
+                        nextReview,
+                        updatedAt: Number.isFinite(updatedAt) && updatedAt > 0 ? updatedAt : 0,
+                    };
+                });
+            }
+        } catch (error) {
+            console.warn('Kanji refresh progress could not be loaded', error);
+            kanjiRefreshProgress = {};
+        }
+    }
+
+    function saveKanjiRefreshProgress() {
+        try {
+            localStorage.setItem(KANJI_REFRESH_PROGRESS_KEY, JSON.stringify(kanjiRefreshProgress));
+            return true;
+        } catch (error) {
+            console.warn('Kanji refresh progress could not be saved', error);
+            return false;
+        }
+    }
+
+    function exportKanjiRefreshProgress() {
+        if (!kanjiRefreshItems) return;
+        const exportedAt = Date.now();
+        const progress = {};
+        kanjiRefreshCharacterSet.forEach(character => {
+            if (kanjiRefreshProgress[character]) progress[character] = getKanjiRefreshState({ kanji: character });
+        });
+        const payload = {
+            format: 'nihongo-no-dashi-kanji-refresh-progress',
+            version: 1,
+            exportedAt: new Date(exportedAt).toISOString(),
+            progress,
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = `nihongo-no-dashi-kanji-progress-${new Date(exportedAt).toISOString().slice(0, 10)}.json`;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        document.getElementById('kr-transfer-status').textContent = 'Progress file downloaded. Sync that file, then load it on your other device.';
+        showToast('Progress file downloaded.', 'var(--success)');
+    }
+
+    async function importKanjiRefreshProgress(event) {
+        const input = event.target;
+        const file = input.files?.[0];
+        if (!file || !kanjiRefreshItems) return;
+        const status = document.getElementById('kr-transfer-status');
+        try {
+            const payload = JSON.parse(await file.text());
+            if (payload?.format !== 'nihongo-no-dashi-kanji-refresh-progress' || payload.version !== 1 || !payload.progress || typeof payload.progress !== 'object' || Array.isArray(payload.progress)) {
+                throw new Error('Unsupported progress file.');
+            }
+            const parsedExportTime = Date.parse(payload.exportedAt || '');
+            const fallbackUpdatedAt = Number.isFinite(parsedExportTime) ? parsedExportTime : Date.now();
+            let merged = 0;
+            Object.entries(payload.progress).forEach(([character, imported]) => {
+                if (!kanjiRefreshCharacterSet.has(character) || !imported || typeof imported !== 'object') return;
+                const level = Number(imported.level);
+                const nextReview = Number(imported.nextReview);
+                const importedTimestamp = Number(imported.updatedAt);
+                if (!Number.isInteger(level) || level < 0 || level > 9 || !Number.isFinite(nextReview) || nextReview < 0) return;
+                const updatedAt = Number.isFinite(importedTimestamp) && importedTimestamp > 0 ? importedTimestamp : fallbackUpdatedAt;
+                const localUpdatedAt = getKanjiRefreshState({ kanji: character }).updatedAt;
+                if (kanjiRefreshProgress[character] && updatedAt < localUpdatedAt) return;
+                kanjiRefreshProgress[character] = { level, nextReview, updatedAt };
+                merged++;
+            });
+            const saved = saveKanjiRefreshProgress();
+            updateKanjiRefreshStatus();
+            status.textContent = saved
+                ? `Imported and merged ${merged} kanji records. Newer per-kanji progress wins.`
+                : `Merged ${merged} records for this session, but browser storage could not save them.`;
+        } catch (error) {
+            status.textContent = error.message || 'Could not load progress file.';
+        } finally {
+            input.value = '';
+        }
+    }
+
+    function getKanjiRefreshState(item) {
+        const saved = kanjiRefreshProgress[item.kanji] || {};
+        const level = Number(saved.level);
+        const nextReview = Number(saved.nextReview);
+        const updatedAt = Number(saved.updatedAt);
+        return {
+            level: Number.isInteger(level) ? Math.max(0, Math.min(9, level)) : 0,
+            nextReview: Number.isFinite(nextReview) ? nextReview : 0,
+            updatedAt: Number.isFinite(updatedAt) ? updatedAt : 0,
+        };
+    }
+
+    function updateKanjiRefreshStatus() {
+        if (!kanjiRefreshItems) return;
+        const dueCount = kanjiRefreshItems.filter(item => getKanjiRefreshState(item).nextReview <= Date.now()).length;
+        document.getElementById('kr-status').textContent = `${kanjiRefreshItems.length} kanji loaded · ${dueCount} due now · Progress saves in this browser.`;
+    }
+
+    function parseKanjiRefreshCsv(text) {
+        const records = [];
+        let fields = [];
+        let field = '';
+        let quoted = false;
+        for (let index = 0; index < text.length; index++) {
+            const char = text[index];
+            if (quoted) {
+                if (char === '"' && text[index + 1] === '"') {
+                    field += '"';
+                    index++;
+                } else if (char === '"') {
+                    quoted = false;
+                } else {
+                    field += char;
+                }
+            } else if (char === '"') {
+                quoted = true;
+            } else if (char === ',') {
+                fields.push(field);
+                field = '';
+            } else if (char === '\n') {
+                fields.push(field.replace(/\r$/, ''));
+                records.push(fields);
+                fields = [];
+                field = '';
+            } else {
+                field += char;
+            }
+        }
+        if (field.length || fields.length) {
+            fields.push(field.replace(/\r$/, ''));
+            records.push(fields);
+        }
+        if (records.length < 2) throw new Error('Kanji refresh CSV is empty or invalid.');
+        const headers = records.shift().map((header, index) => index === 0 ? header.replace(/^\uFEFF/, '') : header);
+        return records
+            .filter(record => record.some(value => value.trim()))
+            .map(record => Object.fromEntries(headers.map((header, index) => [header, record[index] || ''])))
+            .filter(item => item.kanji);
+    }
+
+    async function loadKanjiRefreshItems() {
+        if (kanjiRefreshItems) return kanjiRefreshItems;
+        if (!kanjiRefreshLoadPromise) {
+            kanjiRefreshLoadPromise = fetch(new URL('./kanji-review/kanji-review.csv', window.location.href))
+                .then(response => {
+                    if (!response.ok) throw new Error(`Could not load review data (${response.status}).`);
+                    return response.text();
+                })
+                .then(parseKanjiRefreshCsv)
+                .then(items => {
+                    kanjiRefreshItems = items;
+                    kanjiRefreshCharacterSet = new Set(items.map(item => item.kanji));
+                    loadKanjiRefreshProgress();
+                    return items;
+                })
+                .catch(error => {
+                    kanjiRefreshLoadPromise = null;
+                    throw error;
+                });
+        }
+        return kanjiRefreshLoadPromise;
+    }
+
+    function updateKanjiRefreshOptions() {
+        const counts = kanjiRefreshItems.reduce((totals, item) => {
+            totals[item.jlpt_level] = (totals[item.jlpt_level] || 0) + 1;
+            return totals;
+        }, {});
+        const options = [
+            ['all', 'All Kanji', kanjiRefreshItems.length],
+            ['N5', 'JLPT N5', counts.N5 || 0],
+            ['N4', 'JLPT N4', counts.N4 || 0],
+            ['N3', 'JLPT N3', counts.N3 || 0],
+            ['WK-only', 'WaniKani Extras', counts['WK-only'] || 0],
+        ];
+        document.getElementById('kr-filter').innerHTML = options.map(([value, label, count]) =>
+            `<option value="${escapeHtml(value)}">${escapeHtml(label)} · ${count}</option>`
+        ).join('');
+        document.getElementById('kr-filter').disabled = false;
+        document.getElementById('kr-start-btn').disabled = false;
+        document.getElementById('kr-save-progress-btn').disabled = false;
+        document.getElementById('kr-load-progress-btn').disabled = false;
+        updateKanjiRefreshStatus();
+    }
+
+    async function openKanjiRefresh() {
+        hideHome();
+        const overlay = document.getElementById('kanji-refresh-overlay');
+        overlay.classList.add('active');
+        overlay.setAttribute('aria-hidden', 'false');
+        resetKanjiRefresh();
+        const status = document.getElementById('kr-status');
+        const startButton = document.getElementById('kr-start-btn');
+        if (!kanjiRefreshItems) {
+            startButton.disabled = true;
+            document.getElementById('kr-filter').disabled = true;
+            status.textContent = 'Loading kanji review items…';
+        }
+        try {
+            await loadKanjiRefreshItems();
+            updateKanjiRefreshOptions();
+        } catch (error) {
+            console.error('Kanji refresh data failed to load', error);
+            status.textContent = `${error.message || 'Could not load review items.'} Close this tool and try again.`;
+        }
+    }
+
+    function closeKanjiRefresh() {
+        window.speechSynthesis?.cancel();
+        const overlay = document.getElementById('kanji-refresh-overlay');
+        overlay.classList.remove('active');
+        overlay.setAttribute('aria-hidden', 'true');
+        showHome();
+    }
+
+    function resetKanjiRefresh() {
+        document.getElementById('kr-setup').hidden = false;
+        document.getElementById('kr-session').hidden = true;
+        document.getElementById('kr-summary').hidden = true;
+        document.getElementById('kr-card').classList.remove('is-flipped');
+        kanjiRefreshQueue = [];
+        kanjiRefreshCurrentTask = null;
+        kanjiRefreshMissedTasks = [];
+        kanjiRefreshAnswered = 0;
+        kanjiRefreshKnown = 0;
+        kanjiRefreshTotal = 0;
+        kanjiRefreshRevealed = false;
+        updateKanjiRefreshStatus();
+    }
+
+    function startKanjiRefresh() {
+        if (!kanjiRefreshItems) return;
+        const filter = document.getElementById('kr-filter').value;
+        const mode = document.getElementById('kr-mode').value;
+        const now = Date.now();
+        const items = kanjiRefreshItems.filter(item => {
+            const matchesFilter = filter === 'all' || item.jlpt_level === filter;
+            return matchesFilter && (mode === 'all' || getKanjiRefreshState(item).nextReview <= now);
+        });
+        if (!items.length) {
+            document.getElementById('kr-status').textContent = 'No kanji are due in this set. Choose All Kanji to practice now.';
+            return;
+        }
+        const bothDirections = document.getElementById('kr-directions').value === 'both';
+        const tasks = items.flatMap(item => {
+            const firstDirection = Math.random() < 0.5 ? 'recognition' : 'recall';
+            const round = { answers: 0, correct: true, expectedAnswers: bothDirections ? 2 : 1 };
+            return bothDirections
+                ? [
+                    { item, direction: firstDirection, round },
+                    { item, direction: firstDirection === 'recognition' ? 'recall' : 'recognition', round },
+                ]
+                : [{ item, direction: firstDirection, round }];
+        });
+        kanjiRefreshQueue = shuffleReviewTasks(tasks);
+        kanjiRefreshMissedTasks = [];
+        kanjiRefreshAnswered = 0;
+        kanjiRefreshKnown = 0;
+        kanjiRefreshTotal = kanjiRefreshQueue.length;
+        document.getElementById('kr-setup').hidden = true;
+        document.getElementById('kr-summary').hidden = true;
+        document.getElementById('kr-session').hidden = false;
+        document.getElementById('kr-progress-bar').style.width = '0%';
+        document.getElementById('kr-progress-track').setAttribute('aria-valuenow', '0');
+        nextKanjiRefreshPrompt();
+    }
+
+    function nextKanjiRefreshPrompt() {
+        if (!kanjiRefreshQueue.length) {
+            finishKanjiRefresh();
+            return;
+        }
+        kanjiRefreshCurrentTask = kanjiRefreshQueue.shift();
+        kanjiRefreshRevealed = false;
+        const { item, direction } = kanjiRefreshCurrentTask;
+        const isRecognition = direction === 'recognition';
+        const card = document.getElementById('kr-card');
+        const prompt = document.getElementById('kr-prompt');
+        card.classList.remove('is-flipped');
+        card.setAttribute('aria-label', 'Reveal kanji answer');
+        document.getElementById('kr-direction').textContent = isRecognition ? 'KANJI → READINGS & MEANING' : 'MEANING → KANJI';
+        prompt.textContent = isRecognition ? item.kanji : item.meaning;
+        prompt.classList.toggle('is-meaning', !isRecognition);
+        document.getElementById('kr-answer-kanji').textContent = item.kanji;
+        document.getElementById('kr-answer-meaning').textContent = item.meaning;
+        document.getElementById('kr-onyomi').textContent = item.onyomi || '—';
+        document.getElementById('kr-kunyomi').textContent = item.kunyomi || '—';
+        document.getElementById('kr-example-word').innerHTML = `${escapeHtml(item.example_word || '')} <span>${item.example_word_reading ? `(${escapeHtml(item.example_word_reading)})` : ''}</span>`;
+        document.getElementById('kr-example-sentence').textContent = item.example_sentence || '';
+        document.getElementById('kr-example-translation').textContent = item.translation || '';
+        const reviewLevel = getKanjiRefreshState(item).level;
+        const tags = [item.jlpt_level === 'WK-only' ? 'WaniKani' : item.jlpt_level, item.wanikani_level ? `WK Level ${item.wanikani_level}` : '', `Review Level ${reviewLevel}`];
+        document.getElementById('kr-tags').innerHTML = tags.filter(Boolean).map(tag => `<span class="kr-tag">${escapeHtml(tag)}</span>`).join('');
+        document.getElementById('kr-session-count').textContent = `${kanjiRefreshAnswered + 1} / ${kanjiRefreshTotal} PROMPTS`;
+        document.getElementById('kr-reveal-btn').hidden = false;
+        document.getElementById('kr-grade-actions').hidden = true;
+    }
+
+    function flipKanjiRefreshCard() {
+        if (!kanjiRefreshCurrentTask || kanjiRefreshRevealed) return;
+        kanjiRefreshRevealed = true;
+        document.getElementById('kr-card').classList.add('is-flipped');
+        document.getElementById('kr-card').setAttribute('aria-label', 'Kanji answer revealed');
+        document.getElementById('kr-reveal-btn').hidden = true;
+        document.getElementById('kr-grade-actions').hidden = false;
+    }
+
+    function gradeKanjiRefresh(known) {
+        if (!kanjiRefreshCurrentTask || !kanjiRefreshRevealed) return;
+        const { item, direction, round } = kanjiRefreshCurrentTask;
+        if (known) kanjiRefreshKnown++;
+        else kanjiRefreshMissedTasks.push({ item, direction });
+        round.correct &&= known;
+        round.answers++;
+        if (round.answers === round.expectedAnswers) {
+            const oldState = getKanjiRefreshState(item);
+            const resultingLevel = round.correct ? Math.min(9, oldState.level + 1) : Math.max(0, oldState.level - 1);
+            const intervals = [0, 14400000, 28800000, 86400000, 172800000, 604800000, 1209600000, 2592000000, 10000000000];
+            const reviewedAt = Date.now();
+            kanjiRefreshProgress[item.kanji] = {
+                level: resultingLevel,
+                nextReview: reviewedAt + intervals[Math.min(resultingLevel, 8)],
+                updatedAt: reviewedAt,
+            };
+            saveKanjiRefreshProgress();
+            updateKanjiRefreshStatus();
+        }
+        kanjiRefreshAnswered++;
+        const progress = Math.round(kanjiRefreshAnswered / kanjiRefreshTotal * 100);
+        document.getElementById('kr-progress-bar').style.width = `${progress}%`;
+        document.getElementById('kr-progress-track').setAttribute('aria-valuenow', String(progress));
+        kanjiRefreshCurrentTask = null;
+        nextKanjiRefreshPrompt();
+    }
+
+    function finishKanjiRefresh() {
+        document.getElementById('kr-session').hidden = true;
+        document.getElementById('kr-summary').hidden = false;
+        const missedItems = [...new Map(kanjiRefreshMissedTasks.map(task => [task.item.kanji, task.item])).values()];
+        document.getElementById('kr-summary-score').textContent = `${kanjiRefreshKnown} / ${kanjiRefreshAnswered} prompts marked known`;
+        document.getElementById('kr-summary-detail').textContent = missedItems.length
+            ? `${kanjiRefreshMissedTasks.length} prompts need another pass across ${missedItems.length} kanji. SRS progress saves in this browser.`
+            : 'Every prompt was marked known. SRS progress saves in this browser.';
+        document.getElementById('kr-missed-list').innerHTML = missedItems.map(item =>
+            `<span class="kr-missed-chip"><strong>${escapeHtml(item.kanji)}</strong> · ${escapeHtml(item.meaning)}</span>`
+        ).join('');
+        document.getElementById('kr-retry-btn').hidden = !kanjiRefreshMissedTasks.length;
+    }
+
+    function retryMissedKanji() {
+        if (!kanjiRefreshMissedTasks.length) return;
+        kanjiRefreshQueue = shuffleReviewTasks(kanjiRefreshMissedTasks.map(task => ({
+            ...task,
+            round: { answers: 0, correct: true, expectedAnswers: 1 },
+        })));
+        kanjiRefreshMissedTasks = [];
+        kanjiRefreshAnswered = 0;
+        kanjiRefreshKnown = 0;
+        kanjiRefreshTotal = kanjiRefreshQueue.length;
+        document.getElementById('kr-summary').hidden = true;
+        document.getElementById('kr-session').hidden = false;
+        document.getElementById('kr-progress-bar').style.width = '0%';
+        document.getElementById('kr-progress-track').setAttribute('aria-valuenow', '0');
+        nextKanjiRefreshPrompt();
+    }
+
+    function speakKanjiRefreshExample(event = null) {
+        if (event) event.stopPropagation();
+        const sentence = kanjiRefreshCurrentTask?.item.example_sentence;
+        if (!sentence || !('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(sentence);
+        utterance.lang = 'ja-JP';
+        window.speechSynthesis.speak(utterance);
+    }
+
     function hideHome() {
         const overlay = document.getElementById('home-overlay');
         if (overlay) overlay.style.display = 'none';
@@ -3913,6 +4498,27 @@
 
     /* Global keyboard shortcuts for session navigation */
     window.addEventListener('keydown', e => {
+        const kanjiRefreshOverlay = document.getElementById('kanji-refresh-overlay');
+        if (kanjiRefreshOverlay.classList.contains('active')) {
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                closeKanjiRefresh();
+                return;
+            }
+            if (document.getElementById('kr-session').hidden) return;
+            if (['INPUT', 'SELECT', 'TEXTAREA', 'BUTTON'].includes(e.target?.tagName)) return;
+            if (e.code === 'Space') {
+                e.preventDefault();
+                flipKanjiRefreshCard();
+            } else if (e.key === '1') {
+                gradeKanjiRefresh(true);
+            } else if (e.key === '2') {
+                gradeKanjiRefresh(false);
+            } else if (e.key === 'v' || e.key === 'V') {
+                speakKanjiRefreshExample();
+            }
+            return;
+        }
         if (!isFlipped && document.getElementById('typed-answer').style.display !== 'none' && /^[a-z]$/i.test(e.key)) return;
         if (!document.getElementById('deck-form-overlay').hidden) {
             if (e.key === 'Escape') closeDeckForm();
