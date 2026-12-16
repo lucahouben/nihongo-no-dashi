@@ -263,7 +263,7 @@
             letter-spacing: 1px; text-align: center; text-transform: uppercase;
         }
         #front-prompt { display: block; width: 100%; text-align: center; }
-        .kanji-trigger { border-bottom: 1px dotted currentColor; cursor: help; }
+        .kanji-trigger { text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-skip-ink: none; cursor: help; }
         .kanji-trigger:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
         .card-back {
             overflow: hidden; border-bottom: 5px solid var(--stage-prepping); background: var(--card-bg);
@@ -478,7 +478,7 @@
         #type-text { padding: 4px 11px !important; font-size: 0.72rem !important; letter-spacing: 0.06em; line-height: 1.35; }
         .card-back-actions > button:last-child { color: var(--muted) !important; font-family: 'JetBrains Mono', 'Fira Code', monospace; }
         #summary-correct { color: var(--success) !important; }
-        #summary-wrong { color: #ffffff !important; }
+        #summary-wrong { color: var(--error) !important; }
         #session-counter, #audio-mode-toggle { color: var(--muted) !important; font-family: 'JetBrains Mono', 'Fira Code', monospace; }
         .card-correct .card-face {
             border-color: var(--success) !important;
