@@ -6,7 +6,7 @@ A single-page Japanese vocabulary and sentence flashcard app with spaced repetit
 
 - Review the built-in vocabulary deck or any of your named vocabulary or sentence decks from the dashboard. Every deck keeps its own items, due counts, stages, and review schedule.
 - Create, rename, and delete named decks. A new deck can be a vocabulary deck with the full set of word fields or a sentence deck with a Japanese sentence and translation. The built-in vocabulary deck stays as the default deck.
-- Review each item in both directions: Japanese → English and English → Japanese. Vocabulary answers include kanji, reading, meaning, type, conjugation, and an example sentence; sentence answers show the full Japanese sentence and its translation.
+- Choose the review direction at the start of each session: Japanese → English, English → Japanese, or both (the default). Vocabulary answers include kanji, reading, meaning, type, conjugation, and an example sentence; sentence answers show the full Japanese sentence and its translation.
 - Review cards due for repetition, or practice all items or a selected memory stage without changing SRS data.
 - Track vocabulary through five themed stages:
 
@@ -20,7 +20,7 @@ A single-page Japanese vocabulary and sentence flashcard app with spaced repetit
 
 - Add words or sentences manually. Vocabulary capture supports dictionary auto-fill and example lookup powered by Jotoba. The `+` button adapts to the active deck; the capture form lets you pick which vocabulary or sentence deck receives the item, defaulting to the active one.
 - View kanji readings, definitions, radicals, and stroke counts from the card prompt. The interface uses KanjiAPI and KanjiVG for these details.
-- Use the standalone Kanji Refresh tool from the home launcher to review the N5–N3 and WaniKani kanji set in both directions. Its due/all sessions and SRS progress stay in browser storage, with JSON export/import for manual cross-device sync; it never writes to flashcard decks or Supabase.
+
 - Play Japanese pronunciation with the browser's speech synthesis from the front of the card or the revealed answer (or press `V`). Sentence cards speak the full Japanese sentence.
 - Switch between dark and light themes; the interface is responsive and includes accessible labels and tooltips.
 - Add a word from a URL with `kanji`, `reading`, `meaning`, `type`, and `example` parameters. Missing reading, meaning, or type are looked up when possible; an example sentence is also searched for when one is not provided. URL quick-add always targets the vocabulary deck.
@@ -146,13 +146,13 @@ Because the function is public, anyone who knows the project URL and publishable
 
 ## Spaced repetition
 
-Each due session has two shuffled passes. In the first pass, each item is prompted in one randomly chosen direction; the second pass tests that same item in the opposite direction. This separates the prompts instead of showing an item's answer immediately before testing it in reverse:
+With the default **BOTH** setting, each due session has two shuffled passes. In the first pass, each item is prompted in one randomly chosen direction; the second pass tests that same item in the opposite direction. This separates the prompts instead of showing an item's answer immediately before testing it in reverse:
 
 1. Recall the English meaning from the Japanese word (or Japanese audio when audio mode is enabled).
 2. Recall the Japanese word from its English meaning.
 3. Reveal the answer, which includes the kanji, reading, meaning, word type, conjugation when present, and example.
 
-An item advances one level only when both directions are marked correct. If either direction is marked incorrect, the level drops by one, stopping at level 0, after both prompts have been answered. The item remains in the due-session queue for another pair of prompts after the other queued prompts; a successful item leaves the queue. Practice sessions use the same two-pass prompts but do not save SRS changes. Existing levels, due dates, and the interval schedule are unchanged, so no database migration is needed.
+An item advances one level only when both directions are marked correct. If either direction is marked incorrect, the level drops by one, stopping at level 0, after both prompts have been answered. The item remains in the due-session queue for another pair of prompts after the other queued prompts; a successful item leaves the queue. With **EN → JA** or **JA → EN** selected, each item is prompted once per round in that direction, and one correct answer advances the level. Practice sessions use the same prompts but do not save SRS changes. Existing levels, due dates, and the interval schedule are unchanged, so no database migration is needed.
 
 This design applies two established learning principles: spaced review and retrieval practice. The evidence supports distributing retrieval over time, and each prompt direction exercises recall from a different cue. The cited research does not prescribe this exact two-prompt rule or the app's level schedule; the two-direction gate is a practical way to require success with both kinds of recall before increasing the shared item level.
 
